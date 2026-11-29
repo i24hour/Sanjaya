@@ -8,3 +8,10 @@ Finds what gets the account more impressions, from the X Premium analytics expor
 
 Output: `output/report.md` (post types, formats, features, time of day, winners vs the rest,
 replies vs originals, month by month) and `output/posts.csv` (each post with its features).
+
+## Radar (`python radar.py`)
+
+Every run scores 14 subjects in the niche (Nvidia, OpenAI, Anthropic, Grok/Elon, Indian markets, H-1B, ...)
+on news velocity (Google News, last 3 h vs usual pace), Hacker News attention, Google Trends India and
+market moves, weighted by how well each subject has worked for the account. Output: `output/radar.md`,
+the top 5 opportunities with headlines and reply angles taken from the account's best posts.
