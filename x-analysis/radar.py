@@ -111,6 +111,40 @@ def market_move(ticker):
     return {"price": price, "change_pct": 100 * (price - prev) / prev if prev else 0.0}
 
 
+FEED = HERE / "feed"
+
+
+def load_feed(now, max_age_h=6):
+    """Viral posts collected by Claude Duet on the Mac (see COLLECTOR.md). Newest files only."""
+    import csv
+    posts = []
+    for f in sorted(FEED.glob("viral_*.csv"))[-4:]:
+        try:
+            made = datetime.strptime(f.stem[6:], "%Y%m%d_%H%M").replace(tzinfo=IST)
+        except ValueError:
+            continue
+        if now - made > timedelta(hours=max_age_h):
+            continue
+        with f.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                try:
+                    posted = datetime.strptime(r["posted_ist"].strip(), "%Y-%m-%d %H:%M").replace(tzinfo=IST)
+                except (KeyError, ValueError):
+                    continue
+                num = lambda k: float(str(r.get(k) or 0).replace(",", "") or 0)
+                age_h = max((now - posted).total_seconds() / 3600, 0.25)
+                posts.append({"url": r.get("post_url", ""), "author": r.get("author_handle", ""),
+                              "text": r.get("text", ""), "views": num("views"), "likes": num("likes"),
+                              "replies": num("replies"), "age_h": age_h,
+                              "views_per_h": num("views") / age_h, "likes_per_h": num("likes") / age_h})
+    seen, out = set(), []
+    for p in sorted(posts, key=lambda p: -p["views_per_h"]):
+        if p["url"] not in seen:
+            seen.add(p["url"])
+            out.append(p)
+    return out
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     now = datetime.now(timezone.utc)
@@ -125,6 +159,7 @@ def main():
 
     trends = safe(google_trends_in, default=[])
     hn = safe(hacker_news, default=[])
+    feed = load_feed(now)
     rows = []
     for subject, (query, alias, ticker, fit) in WATCH.items():
         news = safe(google_news, query, default=[])
@@ -139,8 +174,12 @@ def main():
         tr_hits = [t for t in trends if pat.search(t["term"] + " " + " ".join(t["news"]))]
         move = safe(market_move, ticker, default=None) if ticker else None
         mv = abs(move["change_pct"]) if move else 0.0
+        x_hits = [p for p in feed if pat.search(p["text"])]
+        x_heat = min(sum(p["views_per_h"] for p in x_hits[:5]) / 200000, 1) if feed else 0
         heat = (min(velocity, 4) / 4) * 0.45 + min(hn_score / 600, 1) * 0.2 \
             + min(len(tr_hits), 2) / 2 * 0.15 + min(mv / 4, 1) * 0.2
+        if feed:  # X itself is the strongest signal when we have it
+            heat = 0.6 * heat + 0.4 * x_heat
         score = round(100 * heat * (0.4 + 0.6 * fit), 1)
         rows.append({
             "subject": subject, "score": score, "fit": fit, "velocity": round(velocity, 2),
@@ -148,6 +187,7 @@ def main():
             "hn": [{"title": h["title"], "points": h["points"], "comments": h["comments"]} for h in hn_hits[:3]],
             "trends_in": [t["term"] for t in tr_hits[:3]],
             "market": move,
+            "x_posts": x_hits[:3],
             "headlines": [{"title": n["title"], "source": n["source"],
                            "age_min": int((now - n["when"]).total_seconds() // 60)}
                           for n in sorted(last48, key=lambda n: n["when"], reverse=True)[:4]],
@@ -171,9 +211,22 @@ def main():
         for h in r["headlines"][:3]:
             age = f"{h['age_min'] // 60} h" if h["age_min"] >= 60 else f"{h['age_min']} min"
             L.append(f"- {h['title']} ({age} ago)")
+        for xp in r.get("x_posts", [])[:2]:
+            L.append(f"- 🔥 X: @{xp['author']} · {xp['views_per_h'] / 1000:.0f}K views/h · "
+                     f"{xp['text'][:110]} {xp['url']}")
         a1, a2 = ANGLES[(k - 1) % len(ANGLES)], ANGLES[(k + 2) % len(ANGLES)]
         L.append(f"\n**Do:** find the biggest account's post on this from the last hour and reply within "
                  f"15 minutes. Angles that worked for you: *{a1[0]}*: {a1[1]} Or *{a2[0]}*: {a2[1]}\n")
+    if feed:
+        L.append("## Reply to these now (fastest-growing posts on X in your niche)\n")
+        L.append("Ranked by views per hour. Fewer than ~300 replies means your reply can still be seen.\n")
+        for xp in [p for p in feed if p["replies"] < 300][:8]:
+            L.append(f"- **{xp['views_per_h'] / 1000:.0f}K views/h** · @{xp['author']} · "
+                     f"{int(xp['replies'])} replies · {xp['age_h']:.1f} h old · {xp['text'][:120]} {xp['url']}")
+        L.append("")
+    else:
+        L.append("*No fresh X feed from Claude Duet in the last 6 hours, so this run uses news, "
+                 "trends and markets only.*\n")
     L.append("## Everything on the radar\n")
     L.append("| Subject | Score | News pace | Market | Fit |\n|---|---|---|---|---|")
     for r in rows:
