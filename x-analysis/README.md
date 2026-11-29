@@ -15,3 +15,10 @@ Every run scores 14 subjects in the niche (Nvidia, OpenAI, Anthropic, Grok/Elon,
 on news velocity (Google News, last 3 h vs usual pace), Hacker News attention, Google Trends India and
 market moves, weighted by how well each subject has worked for the account. Output: `output/radar.md`,
 the top 5 opportunities with headlines and reply angles taken from the account's best posts.
+
+## Posting loop (Claude Duet)
+
+- `COLLECTOR.md`: Duet collects fresh viral niche posts into `feed/` every 3 hours.
+- The radar (cloud, scheduled) writes reply and post drafts to `drafts/drafts_<stamp>.md`.
+- `POSTER.md`: Duet shows the drafts to Priyanshu, posts only approved ones, logs them to `drafts/posted.csv`.
+  Approval is required: X forbids automated keyword-based replies.
