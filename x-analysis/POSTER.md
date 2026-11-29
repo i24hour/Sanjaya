@@ -29,5 +29,15 @@ After each collector run:
   brings views but not followers (304K impressions in November, 39 follows).
 - **Subjects that work:** Nvidia/Jensen, OpenAI, Anthropic, Grok/Elon, AI agents, Indian markets,
   H-1B, EU regulation.
+- **Questions (2-week test, from 30 Nov):** X boosts posts that get replies, and questions invite
+  replies, but only where people already see you.
+  - In replies on big threads: end with an easy question aimed at the thread's audience
+    ("Wait, if SpaceX is Nvidia's biggest customer, who's #2?").
+  - One question post with an image every weekday: a screenshot, benchmark or chart plus a
+    question people can answer in one word or a pick ("Which would you use for coding?",
+    "Be honest: which of these have you paid for?"). Opinion and pick-one questions, not
+    "explain this to me".
+  - Reply to every answer in the first hour; each reply pushes the thread back into feeds.
+  - Log question posts in posted.csv with kind `question` so Sanjaya can compare them.
 - **Original posts:** 1–2 a day on weekdays (Tue–Fri are strongest, weekends weakest). Turn the
   best-performing reply of the day into an original post.
