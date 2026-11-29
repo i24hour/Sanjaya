@@ -14,21 +14,27 @@ You are collecting public X posts for my research repo. Use my logged-in browser
 Only read: do not like, follow, repost, reply or post anything.
 
 1. In a terminal, go to your clone of the Sanjaya repo (called `SANJAYA` below) and run `git pull --rebase origin main`.
-2. For each search below, open `https://x.com/search?q=<QUERY>&f=top` (URL-encode the query),
-   wait for posts to load, scroll down twice, and read up to the first 15 posts.
-   Wait about 30 seconds before the next search.
+2. Run EVERY search below (all 9, even if one is slow). For each, open
+   `https://x.com/search?q=<QUERY>&f=live` (the "Latest" tab; URL-encode the query),
+   wait for posts to load, scroll down 3 times, and read up to 15 posts that pass the rules
+   in step 3. Wait about 30 seconds before the next search. If a search shows nothing,
+   retry it once with `&f=top` instead.
 
-   - `nvidia OR jensen min_faves:200 lang:en`
-   - `openai OR "sam altman" OR chatgpt min_faves:300 lang:en`
-   - `anthropic OR claude min_faves:200 lang:en`
-   - `grok OR xai OR "elon musk" min_faves:500 lang:en`
-   - `"ai agents" OR cursor OR codex min_faves:200 lang:en`
-   - `nifty OR sensex min_faves:100`
-   - `"india" AI startup min_faves:200`
-   - `h1b OR "h-1b" min_faves:200`
-   - `"ai bubble" OR nasdaq min_faves:200 lang:en`
+   - `nvidia OR jensen min_faves:50 lang:en`
+   - `openai OR "sam altman" OR chatgpt min_faves:100 lang:en`
+   - `anthropic OR claude min_faves:50 lang:en`
+   - `grok OR xai OR "elon musk" min_faves:200 lang:en`
+   - `"ai agents" OR cursor OR codex min_faves:50 lang:en`
+   - `nifty OR sensex min_faves:30`
+   - `india AI min_faves:50`
+   - `h1b OR "h-1b" min_faves:50`
+   - `"ai bubble" OR nasdaq min_faves:50 lang:en`
 
-   Skip posts older than 24 hours, ads ("Promoted"), and duplicates.
+   Keep a post only if ALL of these are true:
+   - posted in the last 6 hours (fresh posts are where a reply still gets seen)
+   - at least 2,000 views
+   - not an ad ("Promoted"), not a duplicate
+   It is fine to save fewer than 15 for a search; do not pad with weak posts.
 3. For every post, record:
    `collected_ist, query, post_url, author_handle, author_name, verified, posted_ist,
    text (first 280 characters, newlines as spaces), views, likes, reposts, replies,
