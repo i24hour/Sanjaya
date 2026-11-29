@@ -20,5 +20,4 @@ the top 5 opportunities with headlines and reply angles taken from the account's
 
 - `COLLECTOR.md`: Duet collects fresh viral niche posts into `feed/` every 3 hours.
 - The radar (cloud, scheduled) writes reply and post drafts to `drafts/drafts_<stamp>.md`.
-- `POSTER.md`: Duet shows the drafts to Priyanshu, posts only approved ones, logs them to `drafts/posted.csv`.
-  Approval is required: X forbids automated keyword-based replies.
+- `POSTER.md`: the brief Duet posts from, plus the playbook from the account's own numbers; Duet logs posts to `drafts/posted.csv`.
