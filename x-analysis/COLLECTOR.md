@@ -1,6 +1,7 @@
 # X collector: instructions for Claude Duet
 
-Paste everything below the line into Claude Duet on the Mac (logged into X as @ixtremeai).
+Give this to Claude Duet (its own computer, logged into X as @ixtremeai, with the Sanjaya repo connected).
+Short version to tell Duet: "Read x-analysis/COLLECTOR.md in the Sanjaya repo and follow it every 3 hours."
 It collects public posts that are going viral in the niche and pushes them to the repo,
 where `radar.py` turns them into "reply to these now".
 
@@ -12,7 +13,7 @@ if X shows a rate-limit or "something went wrong" page.
 You are collecting public X posts for my research repo. Use my logged-in browser on x.com.
 Only read: do not like, follow, repost, reply or post anything.
 
-1. In a terminal: `cd ~/Sanjaya && git pull --rebase origin main`.
+1. In a terminal, go to your clone of the Sanjaya repo (called `SANJAYA` below) and run `git pull --rebase origin main`.
 2. For each search below, open `https://x.com/search?q=<QUERY>&f=top` (URL-encode the query),
    wait for posts to load, scroll down twice, and read up to the first 15 posts.
    Wait about 30 seconds before the next search.
@@ -35,10 +36,10 @@ Only read: do not like, follow, repost, reply or post anything.
    Write counts as plain numbers (12.3K → 12300, 1.2M → 1200000). Times in IST,
    format `YYYY-MM-DD HH:MM`.
 4. Save as CSV (header row first) to
-   `~/Sanjaya/x-analysis/feed/viral_<YYYYMMDD_HHMM>.csv` (IST timestamp of now).
+   `SANJAYA/x-analysis/feed/viral_<YYYYMMDD_HHMM>.csv` (IST timestamp of now).
 5. Push it:
    ```
-   cd ~/Sanjaya
+   cd SANJAYA
    git add x-analysis/feed
    git commit -m "X feed <YYYYMMDD_HHMM>"
    git pull --rebase origin main
