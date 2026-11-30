@@ -39,5 +39,15 @@ After each collector run:
     "explain this to me".
   - Reply to every answer in the first hour; each reply pushes the thread back into feeds.
   - Log question posts in posted.csv with kind `question` so Sanjaya can compare them.
+- **Claim + "Confirm this @grok" (one per brief, from 30 Nov):** every brief includes exactly one
+  original post in this format, alongside the reply drafts. Line 1 is a short, surprising claim
+  about a trending AI, tech or markets subject from the radar. Line 2 is "Confirm this @grok", so
+  Grok answers under it and readers come to see the verdict. His example got 609 views against a
+  ~45-view median for his originals:
+  "Guys, I'm sorry but Grok 4.8 will not be releasing
+
+  Confirm this @grok"
+  In the brief, put it under its own heading "Grok claim post". Only this one slot; don't add it
+  to the reply drafts or the question post. Log it in posted.csv with kind `grok_claim`.
 - **Original posts:** 1–2 a day on weekdays (Tue–Fri are strongest, weekends weakest). Turn the
   best-performing reply of the day into an original post.
