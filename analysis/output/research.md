@@ -57,13 +57,13 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Crime & Dark Side | 6 | 2.25M | 3% | 5% |
 | Geopolitics & Defence | 19 | 1.90M | 10% | 20% |
 | Sports | 12 | 1.40M | 6% | 4% |
-| Psychology & Self-Growth | 33 | 1.30M | 16% | 14% |
+| Psychology & Self-Growth | 33 | 1.30M | 16% | 15% |
 | Tech & AI | 11 | 1.30M | 6% | 6% |
 | Politics & Governance | 7 | 1.20M | 4% | 5% |
 | Money & Investing | 31 | 1.00M | 16% | 17% |
 | Entertainment & Celebrities | 16 | 0.98M | 8% | 8% |
 | Business & Startups | 25 | 0.97M | 12% | 7% |
-| Health & Fitness | 34 | 0.65M | 17% | 11% |
+| Health & Fitness | 34 | 0.66M | 17% | 11% |
 | Education & Career | 6 | 0.53M | 3% | 1% |
 
 Topics whose share of views beats their share of episodes are under-served by the show; the reverse are over-served. Topics with fewer than 5 episodes are too thin to read much into.
@@ -77,7 +77,7 @@ Topics whose share of views beats their share of episodes are under-served by th
 |---|---|---|
 | under 1h | 9 | 0.66M |
 | 1–1.5h | 78 | 0.75M |
-| 1.5–2h | 76 | 1.35M |
+| 1.5–2h | 76 | 1.40M |
 | over 2h | 37 | 1.50M |
 
 **Ten most-watched episodes**
@@ -91,7 +91,7 @@ Topics whose share of views beats their share of episodes are under-served by th
 - 13.0M · FO473 · Politics & Governance · President of France on Trump, India, Modi, Tech & Future | H.E. Emmanuel Macron
 - 12.0M · FO176 · Geopolitics & Defence · India, Geopolitics, International Relations, US Visa & PM Modi - Dr S Jaishankar
 - 11.0M · FO85 · Entertainment & Celebrities · Death Threats, Mafia, Sidhu Moose Wala & SRK's Support ft. @Yo Yo Honey Singh
-- 9.6M · FO579 · Geopolitics & Defence · Ex Navy SEAL Who Killed Osama Bin Laden On The Raid & Fear | Robert J. O’Neill
+- 9.7M · FO579 · Geopolitics & Defence · Ex Navy SEAL Who Killed Osama Bin Laden On The Raid & Fear | Robert J. O’Neill
 
 ## 4. Themes found in the transcripts themselves
 

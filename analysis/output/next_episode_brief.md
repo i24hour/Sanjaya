@@ -60,11 +60,11 @@ Language of the next episode: right 72% of the time, vs 69% for "same language a
 | Topic | Episodes | Median views | vs channel |
 |---|---|---|---|
 | Geopolitics & Defence | 5 | 1.40M | 1.40× |
-| Health & Fitness | 4 | 1.19M | 1.19× |
+| Health & Fitness | 4 | 1.24M | 1.24× |
 | Psychology & Self-Growth | 11 | 1.00M | 1.00× |
 | Business & Startups | 6 | 0.99M | 0.99× |
 | Money & Investing | 7 | 0.98M | 0.98× |
-| Tech & AI | 3 | 0.93M | 0.93× |
+| Tech & AI | 3 | 0.95M | 0.95× |
 
 Topics with fewer than 3 recent episodes are left out: one episode is not a trend.
 
@@ -115,14 +115,14 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 
 ## Last 10 episodes (the most recent context)
 
-- FO594 · Psychology & Self-Growth · ? · 0.23M · How to Get a Deeper Voice, Improve Voice Quality & Speak Confidently | Roger Love
+- FO594 · Psychology & Self-Growth · ? · 0.64M · Voice Coach: Stop Sounding Weak, Boring and Unconfident | Roger Love
 - FO593 · Politics & Governance · ? · views n/a · What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain
-- FO592 · Business & Startups · ? · 1.30M · How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla
+- FO592 · Business & Startups · ? · 1.40M · How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla
 - FO591 · Money & Investing · ? · views n/a · How Shadow Economy Shapes Trade, Politics, Money & Power | Mariana Van Zeller
-- FO590 · Health & Fitness · English · 1.40M · How Your Brain Can Make You Successful or Dangerous | Dr. Daniel Amen
-- FO589 · Tech & AI · English · 0.93M · Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri
+- FO590 · Health & Fitness · English · 1.50M · How Successful People Train Their Brain Differently | Dr. Daniel Amen
+- FO589 · Tech & AI · English · 0.95M · Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri
 - FO588 · Psychology & Self-Growth · English · views n/a · Why People Ignore You: The Communication Mistakes You Need To Fix | Vinh Giang
-- FO587 · Business & Startups · English · 0.83M · How To Market Anything In 2027: Creators, Triggers & Communities | Kent Yoshimura
+- FO587 · Business & Startups · English · 0.85M · How To Market Anything In 2027: Creators, Triggers & Communities | Kent Yoshimura
 - FO586 · Psychology & Self-Growth · English · views n/a · Psychology Of Billionaires, Extreme Ambition & Secrets Of Success | Joe Hudson
 - FO585 · Money & Investing · English · 2.60M · Ex-IMF Chief: The Truth About US Debt, Pakistan Loans & Inflation | Gita Gopinath
 

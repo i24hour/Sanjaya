@@ -13,7 +13,7 @@ Based on 568 *Figuring Out* episodes (FO1 to FO594). Transcripts used for 553 of
 | Geopolitics & Defence | 10% |
 | Politics & Governance | 7% |
 
-Last episode: FO594, *How to Get a Deeper Voice, Improve Voice Quality & Speak Confidently | Roger Love*, tagged **Psychology & Self-Growth**.
+Last episode: FO594, *Voice Coach: Stop Sounding Weak, Boring and Unconfident | Roger Love*, tagged **Psychology & Self-Growth**.
 
 ## How good is this? (tested on the last 120 episodes)
 
@@ -59,16 +59,16 @@ Model settings: 50% recent trend (half-life 40 episodes), 0% what usually follow
 | Money & Investing | 31 | 1.00M |
 | Entertainment & Celebrities | 16 | 0.98M |
 | Business & Startups | 25 | 0.97M |
-| Health & Fitness | 34 | 0.65M |
+| Health & Fitness | 34 | 0.66M |
 | Education & Career | 6 | 0.53M |
 
 ## Topic mix of the last 15 episodes
 
-- FO594 · **Psychology & Self-Growth** · How to Get a Deeper Voice, Improve Voice Quality & Speak Confidently | Roger Love
+- FO594 · **Psychology & Self-Growth** · Voice Coach: Stop Sounding Weak, Boring and Unconfident | Roger Love
 - FO593 · **Politics & Governance** · What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain
 - FO592 · **Business & Startups** · How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla
 - FO591 · **Money & Investing** · How Shadow Economy Shapes Trade, Politics, Money & Power | Mariana Van Zeller
-- FO590 · **Health & Fitness** · How Your Brain Can Make You Successful or Dangerous | Dr. Daniel Amen
+- FO590 · **Health & Fitness** · How Successful People Train Their Brain Differently | Dr. Daniel Amen
 - FO589 · **Tech & AI** · Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri
 - FO588 · **Psychology & Self-Growth** · Why People Ignore You: The Communication Mistakes You Need To Fix | Vinh Giang
 - FO587 · **Business & Startups** · How To Market Anything In 2027: Creators, Triggers & Communities | Kent Yoshimura

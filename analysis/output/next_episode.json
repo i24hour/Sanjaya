@@ -37,7 +37,7 @@
     "Signals model alone": {
       "top1": 0.125,
       "top3": 0.3333333333333333,
-      "logloss": 2.793871304766936
+      "logloss": 2.7928331403923576
     },
     "Trend model (previous forecast)": {
       "top1": 0.15,
@@ -307,9 +307,14 @@
       "last100": 0.02
     },
     {
-      "topic": "Education & Career",
+      "topic": "Sports",
       "last20": 0.0,
-      "last100": 0.04
+      "last100": 0.03
+    },
+    {
+      "topic": "Entertainment & Celebrities",
+      "last20": 0.0,
+      "last100": 0.03
     },
     {
       "topic": "Spirituality & Mysteries",
@@ -317,19 +322,14 @@
       "last100": 0.01
     },
     {
-      "topic": "Sports",
+      "topic": "Education & Career",
       "last20": 0.0,
-      "last100": 0.03
+      "last100": 0.04
     },
     {
       "topic": "History & Culture",
       "last20": 0.0,
       "last100": 0.01
-    },
-    {
-      "topic": "Entertainment & Celebrities",
-      "last20": 0.0,
-      "last100": 0.03
     }
   ],
   "view_momentum": [
@@ -337,37 +337,37 @@
       "topic": "Geopolitics & Defence",
       "episodes": 5,
       "median": 1400000.0,
-      "lift": 1.402
+      "lift": 1.4
     },
     {
       "topic": "Health & Fitness",
       "episodes": 4,
-      "median": 1188500.0,
-      "lift": 1.19
+      "median": 1240500.0,
+      "lift": 1.24
     },
     {
       "topic": "Psychology & Self-Growth",
       "episodes": 11,
-      "median": 997000.0,
-      "lift": 0.998
+      "median": 1000000.0,
+      "lift": 1.0
     },
     {
       "topic": "Business & Startups",
       "episodes": 6,
-      "median": 991000.0,
+      "median": 991500.0,
       "lift": 0.992
     },
     {
       "topic": "Money & Investing",
       "episodes": 7,
-      "median": 981000.0,
-      "lift": 0.982
+      "median": 985000.0,
+      "lift": 0.985
     },
     {
       "topic": "Tech & AI",
       "episodes": 3,
-      "median": 931000.0,
-      "lift": 0.932
+      "median": 952000.0,
+      "lift": 0.952
     }
   ],
   "language_backtest": {
