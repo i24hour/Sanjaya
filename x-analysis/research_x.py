@@ -68,7 +68,9 @@ def load_own():
         d = pd.read_csv(f)
         for r in d.to_dict("records"):
             rows.append({"url": r.get("post_url"), "posted": r.get("posted_ist"), "text": r.get("text"),
-                         "kind": "reply" if str(r.get("is_reply", "")).lower() == "yes" else "original",
+                         "kind": "reply" if (str(r.get("is_reply", "")).strip().lower() in ("yes", "true", "1")
+                                             or str(r.get("reply_to_handle", "") or "").strip().lower()
+                                             not in ("", "nan", "ixtremeai")) else "original",
                          "views": num(r.get("views")), "likes": num(r.get("likes")),
                          "replies": num(r.get("replies")), "follows": num(r.get("new_follows", np.nan)),
                          "measured": f.stem[4:], "source": "duet-measured"})
