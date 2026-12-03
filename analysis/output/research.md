@@ -1,14 +1,14 @@
 # Raj Shamani's *Figuring Out*: what he talks about, what works, what's next
 
-Built from 642 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 568 numbered podcast episodes (FO1 to FO594), 553 of them with a transcript.
+Built from 643 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 569 numbered podcast episodes (FO1 to FO595), 553 of them with a transcript.
 
 ## Key findings
 
-1. **The show has moved from business to the mind.** Psychology & Self-Growth went from 15% to 30% of episodes (last 50 vs the 100 before), while Business, Money and Health shrank.
+1. **The show has moved from business to the mind.** Psychology & Self-Growth went from 16% to 28% of episodes (last 50 vs the 100 before), while Business, Money and Health shrank.
 2. **The language has swung back to English.** English-language episodes went from 71% in FO1–100 down to 7% in FO201–300 (the Hindi, Indian-guest era) and back up to 73% in FO501–600, as foreign guests took over. Hindi and English episodes get about the same median views.
 3. **What gets watched isn't what he makes most.** Among topics with 5+ recent episodes, Crime & Dark Side (2.25M median) and Geopolitics & Defence (1.90M) lead; Education & Career trails at 0.53M. Geopolitics is 10% of episodes but 20% of views, while Health is 17% of episodes and 11% of views.
 4. **Longer episodes get more views.** Episodes over 2 hours have a 1.50M median, against 0.75M for 1–1.5 hours (likely partly because bigger guests get longer conversations).
-5. **Next episode:** most likely Psychology & Self-Growth (19%), then Business & Startups and Health & Fitness. Topic choice is only weakly predictable (14% first-guess accuracy vs 9% for the obvious baseline).
+5. **Next episode:** most likely Psychology & Self-Growth (19%), then Business & Startups and Money & Investing. Topic choice is only weakly predictable (14% first-guess accuracy vs 9% for the obvious baseline).
 
 ## 1. What the show is about
 
@@ -17,7 +17,7 @@ Built from 642 channel videos: 618 transcripts downloaded, 18 videos with no tra
 | Business & Startups | 104 | 18% |
 | Psychology & Self-Growth | 90 | 16% |
 | Health & Fitness | 81 | 14% |
-| Money & Investing | 70 | 12% |
+| Money & Investing | 71 | 12% |
 | Entertainment & Celebrities | 48 | 8% |
 | Geopolitics & Defence | 45 | 8% |
 | Politics & Governance | 32 | 6% |
@@ -37,18 +37,18 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Business & Startups | 42% | 25% | 12% | 12% | 10% | 10% |
 | Psychology & Self-Growth | 8% | 15% | 18% | 18% | 12% | 24% |
 | Health & Fitness | 2% | 17% | 19% | 17% | 18% | 12% |
-| Money & Investing | 18% | 12% | 7% | 12% | 14% | 12% |
+| Money & Investing | 18% | 12% | 7% | 12% | 14% | 13% |
 | Entertainment & Celebrities | 8% | 5% | 15% | 10% | 9% | 3% |
 | Geopolitics & Defence | 0% | 7% | 8% | 9% | 7% | 15% |
 | Politics & Governance | 3% | 8% | 4% | 4% | 6% | 8% |
-| Tech & AI | 7% | 1% | 1% | 4% | 9% | 7% |
+| Tech & AI | 7% | 1% | 1% | 4% | 9% | 6% |
 | Education & Career | 7% | 5% | 4% | 3% | 3% | 3% |
 | Crime & Dark Side | 4% | 2% | 6% | 4% | 4% | 2% |
 | Sports | 0% | 1% | 5% | 5% | 5% | 3% |
 | Spirituality & Mysteries | 1% | 0% | 0% | 1% | 0% | 1% |
 | History & Culture | 1% | 1% | 0% | 0% | 1% | 0% |
 | *English-language episodes* | 71% | 31% | 7% | 12% | 18% | 73% |
-| *Median views* | 0.25M | 0.69M | 0.92M | 1.10M | 0.93M | 1.00M |
+| *Median views* | 0.25M | 0.71M | 0.92M | 1.10M | 0.93M | 1.00M |
 
 ## 3. What gets watched (last 200 episodes)
 
@@ -57,7 +57,7 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Crime & Dark Side | 6 | 2.25M | 3% | 5% |
 | Geopolitics & Defence | 19 | 1.90M | 10% | 20% |
 | Sports | 12 | 1.40M | 6% | 4% |
-| Psychology & Self-Growth | 33 | 1.30M | 16% | 15% |
+| Psychology & Self-Growth | 33 | 1.30M | 16% | 14% |
 | Tech & AI | 11 | 1.30M | 6% | 6% |
 | Politics & Governance | 7 | 1.20M | 4% | 5% |
 | Money & Investing | 31 | 1.00M | 16% | 17% |
@@ -82,7 +82,7 @@ Topics whose share of views beats their share of episodes are under-served by th
 
 **Ten most-watched episodes**
 
-- 41.0M · FO343 · Geopolitics & Defence · Khan Sir Podcast: India vs China, Pakistan, Bihar’s Reality & Geopolitics
+- 42.0M · FO343 · Geopolitics & Defence · Khan Sir Podcast: India vs China, Pakistan, Bihar’s Reality & Geopolitics
 - 31.0M · FO364 · Money & Investing · Vijay Mallya Podcast: Rise & Downfall Of Kingfisher Airlines, Loans & RCB
 - 28.0M · FO198 · Geopolitics & Defence · Indian Spy: Dark Reality China, Weapons, Commando Training & Jail - Lucky Bisht
 - 14.0M · FO147 · Health & Fitness · @dr_cuterus On Sexual Health, Orgasm, G-Spot, Oral Sex , NoFap & Infertility
@@ -91,7 +91,7 @@ Topics whose share of views beats their share of episodes are under-served by th
 - 13.0M · FO473 · Politics & Governance · President of France on Trump, India, Modi, Tech & Future | H.E. Emmanuel Macron
 - 12.0M · FO176 · Geopolitics & Defence · India, Geopolitics, International Relations, US Visa & PM Modi - Dr S Jaishankar
 - 11.0M · FO85 · Entertainment & Celebrities · Death Threats, Mafia, Sidhu Moose Wala & SRK's Support ft. @Yo Yo Honey Singh
-- 9.7M · FO579 · Geopolitics & Defence · Ex Navy SEAL Who Killed Osama Bin Laden On The Raid & Fear | Robert J. O’Neill
+- 9.9M · FO579 · Geopolitics & Defence · Ex Navy SEAL Who Killed Osama Bin Laden On The Raid & Fear | Robert J. O’Neill
 
 ## 4. Themes found in the transcripts themselves
 
@@ -123,14 +123,14 @@ Independent of the topic list above: an unsupervised model (NMF) groups transcri
 - 17 episodes: बॉल, प्लेयर, बैटिंग, आईपीएल, विराट, कैप्टन, प्लेयर्स, बॉलर, खेलना
 - 11 episodes: गाने, गाना, सॉन्ग, सिंगर, आर्टिस्ट, सिंगिंग, एल्बम, पंजाबी, सिंगर्स
 
-## 5. Forecast for FO595
+## 5. Forecast for FO596
 
 | Topic | Probability |
 |---|---|
 | Psychology & Self-Growth | 19% |
 | Business & Startups | 14% |
-| Health & Fitness | 12% |
 | Money & Investing | 12% |
+| Health & Fitness | 12% |
 | Geopolitics & Defence | 10% |
 | Politics & Governance | 7% |
 
@@ -140,7 +140,7 @@ Tested on the last 120 episodes, each predicted only from the episodes before it
 |---|---|---|
 | Forecast model | 14% | 41% |
 | Always the most common topic so far | 9% | 42% |
-| Same topic as last episode | 9% | 31% |
+| Same topic as last episode | 9% | 32% |
 | Random guess | 7% | 21% |
 
 The next topic is only weakly predictable: the model's first guess is right about one time in 7. It is best read as a ranking of likely topics, not a call.

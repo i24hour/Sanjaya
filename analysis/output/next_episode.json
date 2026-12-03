@@ -1,48 +1,48 @@
 {
-  "next_episode": 595,
+  "next_episode": 596,
   "topic_probabilities": {
-    "Psychology & Self-Growth": 0.201,
-    "Business & Startups": 0.1327,
-    "Health & Fitness": 0.1203,
-    "Money & Investing": 0.1168,
-    "Geopolitics & Defence": 0.1057,
-    "Politics & Governance": 0.0716,
-    "Tech & AI": 0.0682,
-    "Entertainment & Celebrities": 0.0542,
-    "Crime & Dark Side": 0.0373,
-    "Education & Career": 0.0363,
-    "Sports": 0.0323,
-    "Spirituality & Mysteries": 0.014,
-    "History & Culture": 0.0095
+    "Psychology & Self-Growth": 0.1985,
+    "Business & Startups": 0.1315,
+    "Money & Investing": 0.1262,
+    "Health & Fitness": 0.119,
+    "Geopolitics & Defence": 0.1044,
+    "Politics & Governance": 0.0708,
+    "Tech & AI": 0.0674,
+    "Entertainment & Celebrities": 0.0538,
+    "Crime & Dark Side": 0.0369,
+    "Education & Career": 0.036,
+    "Sports": 0.032,
+    "Spirituality & Mysteries": 0.0139,
+    "History & Culture": 0.0094
   },
-  "p_english": 0.598,
+  "p_english": 0.546,
   "guest_type_probabilities": {
-    "Expert / other": 0.3545,
-    "Doctor / health expert": 0.1621,
-    "Founder / business leader": 0.1254,
-    "Investor / finance expert": 0.1038,
-    "Military / intelligence": 0.0972,
-    "Actor / artist / creator": 0.0542,
-    "Athlete": 0.0323,
-    "Academic / author / scientist": 0.0305,
+    "Expert / other": 0.3504,
+    "Doctor / health expert": 0.1609,
+    "Founder / business leader": 0.1242,
+    "Investor / finance expert": 0.1129,
+    "Military / intelligence": 0.0952,
+    "Actor / artist / creator": 0.0538,
+    "Athlete": 0.032,
+    "Academic / author / scientist": 0.0307,
     "Politician / official / diplomat": 0.026,
-    "Spiritual guide": 0.014
+    "Spiritual guide": 0.0139
   },
   "backtest": {
     "Combined model (signals + trend)": {
       "top1": 0.15,
       "top3": 0.38333333333333336,
-      "logloss": 2.3778695707721615
+      "logloss": 2.372419062191715
     },
     "Signals model alone": {
-      "top1": 0.125,
-      "top3": 0.3333333333333333,
-      "logloss": 2.7928331403923576
+      "top1": 0.13333333333333333,
+      "top3": 0.36666666666666664,
+      "logloss": 2.726730141267885
     },
     "Trend model (previous forecast)": {
       "top1": 0.15,
       "top3": 0.38333333333333336,
-      "logloss": 2.3778695707721615
+      "logloss": 2.372419062191715
     },
     "Always the most common topic": {
       "top1": 0.09166666666666666,
@@ -162,7 +162,7 @@
   "profiles": [
     {
       "topic": "Psychology & Self-Growth",
-      "p": 0.201,
+      "p": 0.1985,
       "guest": "outside the usual categories",
       "language": "English",
       "entities": [
@@ -174,7 +174,7 @@
     },
     {
       "topic": "Business & Startups",
-      "p": 0.1327,
+      "p": 0.1315,
       "guest": "a founder / business leader",
       "language": "English",
       "entities": [
@@ -185,83 +185,83 @@
       ]
     },
     {
-      "topic": "Health & Fitness",
-      "p": 0.1203,
-      "guest": "a doctor / health expert",
+      "topic": "Money & Investing",
+      "p": 0.1262,
+      "guest": "a investor / finance expert",
       "language": "English",
       "entities": [
-        "Dopamine",
-        "Anxiety / depression",
-        "Diabetes / sugar",
-        "AI"
+        "AI",
+        "China",
+        "USA",
+        "Startup funding"
       ]
     }
   ],
   "overdue": [
     {
       "topic": "Entertainment & Celebrities",
-      "since": 54,
+      "since": 55,
       "usual_gap": 8.5,
-      "factor": 6.35
+      "factor": 6.47
     },
     {
       "topic": "Geopolitics & Defence",
-      "since": 13,
+      "since": 14,
       "usual_gap": 4.0,
-      "factor": 3.25
+      "factor": 3.5
     },
     {
       "topic": "Sports",
-      "since": 44,
+      "since": 45,
       "usual_gap": 15.5,
-      "factor": 2.84
+      "factor": 2.9
     },
     {
       "topic": "Crime & Dark Side",
-      "since": 19,
+      "since": 20,
       "usual_gap": 15.5,
-      "factor": 1.23
+      "factor": 1.29
     },
     {
       "topic": "Education & Career",
-      "since": 20,
+      "since": 21,
       "usual_gap": 19.0,
-      "factor": 1.05
+      "factor": 1.11
     },
     {
       "topic": "Tech & AI",
-      "since": 5,
+      "since": 6,
       "usual_gap": 9.0,
-      "factor": 0.56
+      "factor": 0.67
     },
     {
       "topic": "Health & Fitness",
-      "since": 4,
+      "since": 5,
       "usual_gap": 8.5,
-      "factor": 0.47
-    },
-    {
-      "topic": "Money & Investing",
-      "since": 3,
-      "usual_gap": 9.0,
-      "factor": 0.33
+      "factor": 0.59
     },
     {
       "topic": "Business & Startups",
-      "since": 2,
+      "since": 3,
       "usual_gap": 8.5,
-      "factor": 0.24
-    },
-    {
-      "topic": "Politics & Governance",
-      "since": 1,
-      "usual_gap": 16.0,
-      "factor": 0.06
+      "factor": 0.35
     },
     {
       "topic": "Psychology & Self-Growth",
-      "since": 0,
+      "since": 1,
       "usual_gap": 4.0,
+      "factor": 0.25
+    },
+    {
+      "topic": "Politics & Governance",
+      "since": 2,
+      "usual_gap": 16.0,
+      "factor": 0.12
+    },
+    {
+      "topic": "Money & Investing",
+      "since": 0,
+      "usual_gap": 7.0,
       "factor": 0.0
     }
   ],
@@ -273,8 +273,8 @@
     },
     {
       "topic": "Money & Investing",
-      "last20": 0.1,
-      "last100": 0.12
+      "last20": 0.15,
+      "last100": 0.13
     },
     {
       "topic": "Business & Startups",
@@ -282,14 +282,14 @@
       "last100": 0.11
     },
     {
-      "topic": "Politics & Governance",
-      "last20": 0.1,
-      "last100": 0.09
-    },
-    {
       "topic": "Geopolitics & Defence",
       "last20": 0.1,
       "last100": 0.14
+    },
+    {
+      "topic": "Politics & Governance",
+      "last20": 0.1,
+      "last100": 0.08
     },
     {
       "topic": "Tech & AI",
@@ -302,9 +302,9 @@
       "last100": 0.11
     },
     {
-      "topic": "Crime & Dark Side",
-      "last20": 0.05,
-      "last100": 0.02
+      "topic": "History & Culture",
+      "last20": 0.0,
+      "last100": 0.01
     },
     {
       "topic": "Sports",
@@ -312,14 +312,9 @@
       "last100": 0.03
     },
     {
-      "topic": "Entertainment & Celebrities",
+      "topic": "Crime & Dark Side",
       "last20": 0.0,
-      "last100": 0.03
-    },
-    {
-      "topic": "Spirituality & Mysteries",
-      "last20": 0.0,
-      "last100": 0.01
+      "last100": 0.02
     },
     {
       "topic": "Education & Career",
@@ -327,9 +322,14 @@
       "last100": 0.04
     },
     {
-      "topic": "History & Culture",
+      "topic": "Spirituality & Mysteries",
       "last20": 0.0,
       "last100": 0.01
+    },
+    {
+      "topic": "Entertainment & Celebrities",
+      "last20": 0.0,
+      "last100": 0.03
     }
   ],
   "view_momentum": [
@@ -342,8 +342,14 @@
     {
       "topic": "Health & Fitness",
       "episodes": 4,
-      "median": 1240500.0,
-      "lift": 1.24
+      "median": 1242000.0,
+      "lift": 1.242
+    },
+    {
+      "topic": "Money & Investing",
+      "episodes": 6,
+      "median": 1109000.0,
+      "lift": 1.109
     },
     {
       "topic": "Psychology & Self-Growth",
@@ -354,24 +360,18 @@
     {
       "topic": "Business & Startups",
       "episodes": 6,
-      "median": 991500.0,
+      "median": 992000.0,
       "lift": 0.992
-    },
-    {
-      "topic": "Money & Investing",
-      "episodes": 7,
-      "median": 985000.0,
-      "lift": 0.985
     },
     {
       "topic": "Tech & AI",
       "episodes": 3,
-      "median": 952000.0,
-      "lift": 0.952
+      "median": 967000.0,
+      "lift": 0.967
     }
   ],
   "language_backtest": {
-    "model": 0.7241379310344828,
-    "same_as_last": 0.6896551724137931
+    "model": 0.7217391304347827,
+    "same_as_last": 0.6956521739130435
   }
 }
