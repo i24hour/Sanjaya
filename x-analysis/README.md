@@ -21,3 +21,9 @@ the top 5 opportunities with headlines and reply angles taken from the account's
 - `COLLECTOR.md`: Duet collects fresh viral niche posts into `feed/` every 3 hours.
 - The radar (cloud, scheduled) writes reply and post drafts to `drafts/drafts_<stamp>.md`.
 - `POSTER.md`: the brief Duet posts from, plus the playbook from the account's own numbers; Duet logs posts to `drafts/posted.csv`.
+
+## Research loop (`python research_x.py`, every radar run)
+
+Merges past posts, Duet's measurements of each own post (`metrics/own_*.csv`), the follower log
+(`metrics/followers.csv`), what Duet posted (`drafts/posted.csv`) and the niche feed, then reports which
+kinds, topics, targets and formats bring views and followers, and keeps `output/x_model.json` to score drafts.

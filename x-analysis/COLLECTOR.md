@@ -46,12 +46,23 @@ Only read: do not like, follow, repost, reply or post anything.
 5. Push it:
    ```
    cd SANJAYA
-   git add x-analysis/feed
+   git add x-analysis/feed x-analysis/metrics
    git commit -m "X feed <YYYYMMDD_HHMM>"
    git pull --rebase origin main
    git push origin HEAD:main
    ```
 6. Reply with: number of posts saved, and the 3 posts with the most views.
+
+7. MEASURE @ixtremeai's OWN POSTS (this is how Sanjaya learns what works; never skip it).
+   Open `https://x.com/ixtremeai/with_replies`, scroll until you reach posts older than 7 days,
+   and record every post and reply by @ixtremeai from the last 7 days:
+   `measured_ist, post_url, posted_ist, text (first 280 chars), is_reply (yes/no),
+   reply_to_handle, views, likes, replies, reposts, bookmarks`
+   Same number rules as above. Save to `SANJAYA/x-analysis/metrics/own_<YYYYMMDD_HHMM>.csv`.
+   Also read the follower count on `https://x.com/ixtremeai` and append one line
+   `<measured_ist>,<followers>` to `SANJAYA/x-analysis/metrics/followers.csv`
+   (create it with the header `checked_ist,followers` if missing).
+   Push both together with the feed file (`git add x-analysis/feed x-analysis/metrics`).
 
 Repeat every 3 hours between 8:00 and 23:00 IST (just before 8:00, 11:00, 14:00, 17:00, 20:00, 23:00).
 If X blocks or rate-limits you, stop, push what you have, and skip the next run.
