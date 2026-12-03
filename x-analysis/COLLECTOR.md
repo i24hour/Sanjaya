@@ -64,5 +64,15 @@ Only read: do not like, follow, repost, reply or post anything.
    (create it with the header `checked_ist,followers` if missing).
    Push both together with the feed file (`git add x-analysis/feed x-analysis/metrics`).
 
+8. ANALYTICS EXPORT (once a day, on the first run of the day, around 7:40).
+   This is the only source that shows which post brought new followers.
+   - Open `https://x.com/i/account_analytics`, go to the **Content** tab, set the range to the
+     last 28 days, click **Export data**, and save the CSV as
+     `SANJAYA/x-analysis/metrics/analytics_content_<YYYYMMDD>.csv`.
+   - Go to the **Overview** tab, same range, **Export data**, and save it as
+     `SANJAYA/x-analysis/metrics/analytics_overview_<YYYYMMDD>.csv`.
+   - Keep X's own column names; don't edit the files. Push them with the run's other files.
+   If the export button isn't there or fails, skip it for today and say so in your report.
+
 Repeat every 3 hours between 8:00 and 23:00 IST (just before 8:00, 11:00, 14:00, 17:00, 20:00, 23:00).
 If X blocks or rate-limits you, stop, push what you have, and skip the next run.

@@ -76,6 +76,18 @@ def load_own():
         return pd.DataFrame()
     df = pd.DataFrame(rows).dropna(subset=["url"])
     df = df.sort_values("measured").drop_duplicates("url", keep="last")  # latest measurement wins
+    # Official X analytics exports (Duet, daily): impressions and NEW FOLLOWS per post.
+    ax = load_analytics_content()
+    if len(ax):
+        known = set(df["url"])
+        extra = ax[~ax["url"].isin(known)]
+        df = pd.concat([df, extra[["url", "posted", "text", "kind", "views", "likes", "replies", "measured", "source"]]],
+                       ignore_index=True)
+        ax_i = ax.set_index("url")
+        for col in ["follows", "profile_visits"]:
+            df[col] = df["url"].map(ax_i[col]) if col in ax_i else np.nan
+        # the official export's impressions are exact; prefer them over profile counts
+        df["views"] = df["url"].map(ax_i["views"]).fillna(df["views"])
     posted = HERE / "drafts" / "posted.csv"
     if posted.exists():
         p = pd.read_csv(posted)
@@ -92,6 +104,29 @@ def load_own():
     df["chars"] = df["text"].astype(str).str.len()
     df["hour"] = df["posted_t"].dt.hour
     return df
+
+
+def load_analytics_content():
+    """Newest row per post from metrics/analytics_content_*.csv (X's own export, columns matched loosely)."""
+    import analyze_x
+    frames = []
+    for f in sorted((HERE / "metrics").glob("analytics_content_*.csv")):
+        d = analyze_x.canon(pd.read_csv(f))
+        if "text" not in d or "impressions" not in d:
+            continue
+        d["measured"] = f.stem.split("_")[-1]
+        frames.append(d)
+    if not frames:
+        return pd.DataFrame()
+    d = pd.concat(frames).sort_values("measured")
+    url = d["link"] if "link" in d else ("https://x.com/ixtremeai/status/" + d["id"].astype(str))
+    out = pd.DataFrame({
+        "url": url.astype(str).str.replace("twitter.com", "x.com"), "posted": d.get("date"),
+        "text": d["text"], "views": d["impressions"], "likes": d.get("likes"), "replies": d.get("replies"),
+        "follows": d.get("follows"), "profile_visits": d.get("profile_visits"),
+        "measured": "analytics_" + d["measured"], "source": "x-analytics"})
+    out["kind"] = np.where(out["text"].astype(str).str.match(r"^\s*@\w+"), "reply", "original")
+    return out.drop_duplicates("url", keep="last")
 
 
 def load_feed():
@@ -162,6 +197,23 @@ def main():
                     model["target_vph_tertile"][str(k)] = float(r["median"])
                 L.append(f"\nCorrelation between target speed and your reply's views: "
                          f"{np.corrcoef(np.log1p(rep['target_vph']), np.log1p(rep['views']))[0, 1]:.2f}\n")
+        if "follows" in meas and meas["follows"].notna().sum() >= 5:
+            fm = meas[meas["follows"].notna()].copy()
+            fm["f_per_1k"] = 1000 * fm["follows"] / fm["views"].replace(0, np.nan)
+            L.append(f"**Followers per post** ({len(fm)} posts with X analytics): "
+                     f"{int(fm['follows'].sum())} follows from {fmt(fm['views'].sum())} views "
+                     f"({1000 * fm['follows'].sum() / max(fm['views'].sum(), 1):.2f} per 1,000).\n")
+            L.append("| | Posts | Follows | Follows per 1K views |\n|---|---|---|---|")
+            for col in ["kind", "topic"]:
+                g = fm.groupby(col).agg(n=("follows", "size"), f=("follows", "sum"), v=("views", "sum"))
+                for k, r in g.sort_values("f", ascending=False).iterrows():
+                    L.append(f"| {col}: {k} | {int(r.n)} | {int(r.f)} | {1000 * r.f / max(r.v, 1):.2f} |")
+                    model.setdefault("follows", {})[f"{col}:{k}"] = {"n": int(r.n), "follows": int(r.f),
+                                                                       "per_1k": 1000 * r.f / max(r.v, 1)}
+            L.append("\n**Posts that brought the most followers**\n")
+            for r in fm.nlargest(5, "follows").itertuples():
+                L.append(f"- {int(r.follows)} follows · {fmt(r.views)} views · {r.kind} · {str(r.text)[:100]}")
+            L.append("")
         top = meas.nlargest(5, "views")
         L.append("**Your 5 best posts**\n")
         for r in top.itertuples():
@@ -195,7 +247,8 @@ def main():
                      f"({gain / days:+.1f}/day).\n")
         else:
             L.append(f"{int(f['followers'].iloc[-1])} followers (first reading; growth shows from the next).\n")
-    ov = HERE / "data" / "account_overview_analytics.csv"
+    ovs = sorted((HERE / "metrics").glob("analytics_overview_*.csv"))
+    ov = ovs[-1] if ovs else HERE / "data" / "account_overview_analytics.csv"
     if ov.exists():
         d = pd.read_csv(ov)
         d.columns = [c.lower().replace(" ", "_") for c in d.columns]
@@ -243,6 +296,10 @@ def main():
         recs.append(f"Your best topic so far: **{tp[0]}**.")
     if model.get("best_targets"):
         recs.append("Reply first to: " + ", ".join("@" + a for a in model["best_targets"][:5]) + ".")
+    fol = {k: v for k, v in model.get("follows", {}).items() if v["n"] >= 3}
+    if fol:
+        bf = max(fol.items(), key=lambda kv: kv[1]["per_1k"])
+        recs.append(f"Most followers per view: **{bf[0]}** ({bf[1]['per_1k']:.2f} follows per 1K views).")
     recs.append("For followers, not just views: pin your best post and keep the bio a one-line promise; "
                 "every viral reply sends people to the profile.")
     if pend:
