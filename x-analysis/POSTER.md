@@ -16,8 +16,11 @@ After each collector run:
 
 ## The playbook (from @ixtremeai's own numbers)
 
-- **Replies are the engine.** Replies on big accounts' threads got a median of 7,700 impressions;
-  original posts got 85. Reply early: posts under 6 hours old with fewer than ~300 replies.
+- **Aim, don't spray (measured 3 Dec, 153 posts).** At ~22 posts a day the median post gets ~36 views;
+  replies to small accounts almost never pass 50. What breaks out is being among the first replies
+  under a huge account on a fresh story (@DarioAmodei reply 6.2K, Altman clip reply 1.3K). Prefer
+  8–10 well-aimed posts a day: reply within 30 minutes to the biggest account on the story.
+  The latest numbers are always in the newest brief's "What's working".
 - **Formats that worked:**
   - comparison joke: "The same we had at $AAPL without Steve Jobs" (12K)
   - self-own one-liner: "Bro sorry, they trained it on my GitHub repos" (11K)
