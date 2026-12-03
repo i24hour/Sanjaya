@@ -28,6 +28,9 @@ After each collector run:
   - market irony with one number: "Stock dumps when he quits then adds 270B anyway" (4.5K)
   - prediction as a question: "Board gonna fire him and beg him back in the same week?" (3.9K)
 - **Short wins.** One or two lines.
+- **Relatable self-owns and Indian humour beat news restatements** (measured 3 Dec: "Even my group
+  project had a more consistent story" 328 views, "GPT-6 quality at chai prices" 155, a plain
+  "Third day on Capitol Hill" 9).
 - **Witty, not abusive.** The clean replies got as much reach as the abusive ones, and abuse
   brings views but not followers (304K impressions in November, 39 follows).
 - **Subjects that work:** Nvidia/Jensen, OpenAI, Anthropic, Grok/Elon, AI agents, Indian markets,
@@ -50,6 +53,8 @@ After each collector run:
   "Guys, I'm sorry but Grok 4.8 will not be releasing
 
   Confirm this @grok"
+  Measured 3 Dec: dry news restatements flop ("Nvidia's lawyer contradicted Jensen" 8 views, the long
+  GPT-6.2 claim 23); the playful, surprising one got 3.7K. Line 1 needs a twist or a laugh, in one line.
   In the brief, put it under its own heading "Grok claim post". Only this one slot; don't add it
   to the reply drafts or the question post. Log it in posted.csv with kind `grok_claim`.
 - **Original posts:** 1–2 a day on weekdays (Tue–Fri are strongest, weekends weakest). Turn the
