@@ -3,4 +3,5 @@ episode,made_on,top1,top2,top3,p_top1,p_english,actual_topic,actual_language,hit
 593,2026-11-25,Psychology & Self-Growth,Business & Startups,Health & Fitness,0.195,0.727,Politics & Governance,unknown,False,False,
 594,2026-11-27,Psychology & Self-Growth,Business & Startups,Health & Fitness,0.193,0.647,Psychology & Self-Growth,unknown,True,True,
 595,2026-11-29,Psychology & Self-Growth,Business & Startups,Health & Fitness,0.201,0.598,Money & Investing,unknown,False,False,
-596,2026-12-03,Psychology & Self-Growth,Business & Startups,Money & Investing,0.198,0.546,,,,,
+596,2026-12-03,Psychology & Self-Growth,Business & Startups,Money & Investing,0.198,0.546,Psychology & Self-Growth,unknown,True,True,
+597,2026-12-05,Psychology & Self-Growth,Business & Startups,Health & Fitness,0.205,0.494,,,,,
