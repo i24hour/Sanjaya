@@ -1,19 +1,19 @@
 # Raj Shamani: what's the next episode about?
 
-Based on 570 *Figuring Out* episodes (FO1 to FO596). Transcripts used for 553 of them; the rest are tagged from the title alone.
+Based on 571 *Figuring Out* episodes (FO1 to FO597). Transcripts used for 553 of them; the rest are tagged from the title alone.
 
-## Forecast for FO597
+## Forecast for FO598
 
 | Topic | Probability |
 |---|---|
-| Psychology & Self-Growth | 21% |
+| Psychology & Self-Growth | 20% |
 | Business & Startups | 13% |
 | Health & Fitness | 12% |
 | Money & Investing | 11% |
-| Geopolitics & Defence | 10% |
+| Geopolitics & Defence | 11% |
 | Politics & Governance | 7% |
 
-Last episode: FO596, *You Can Change Your Emotional Patterns In 30 Days | Mitesh & Indu*, tagged **Psychology & Self-Growth**.
+Last episode: FO597, *Ex-CIA Officer On How China Conducts Espionage In America | Tracy Walder*, tagged **Geopolitics & Defence**.
 
 ## How good is this? (tested on the last 120 episodes)
 
@@ -36,13 +36,13 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 | Spirituality & Mysteries | 2% | 0% | +2 pts |
 | Crime & Dark Side | 4% | 2% | +2 pts |
 | Other | 2% | 0% | +2 pts |
+| Business & Startups | 12% | 11% | +1 pts |
 | Politics & Governance | 8% | 7% | +1 pts |
-| Business & Startups | 12% | 12% | +0 pts |
 | Tech & AI | 8% | 8% | +0 pts |
 | Sports | 2% | 3% | -1 pts |
 | History & Culture | 0% | 1% | -1 pts |
-| Geopolitics & Defence | 12% | 13% | -1 pts |
 | Education & Career | 2% | 4% | -2 pts |
+| Geopolitics & Defence | 12% | 14% | -2 pts |
 | Health & Fitness | 10% | 14% | -4 pts |
 | Entertainment & Celebrities | 0% | 6% | -6 pts |
 | Money & Investing | 8% | 14% | -6 pts |
@@ -52,19 +52,20 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 | Topic | Episodes | Median views |
 |---|---|---|
 | Crime & Dark Side | 6 | 2.25M |
-| Geopolitics & Defence | 19 | 1.90M |
+| Geopolitics & Defence | 20 | 1.75M |
+| Tech & AI | 11 | 1.40M |
 | Sports | 12 | 1.40M |
 | Psychology & Self-Growth | 33 | 1.30M |
-| Tech & AI | 11 | 1.30M |
-| Politics & Governance | 7 | 1.20M |
+| Politics & Governance | 7 | 1.30M |
 | Money & Investing | 31 | 1.00M |
 | Entertainment & Celebrities | 16 | 0.98M |
 | Business & Startups | 25 | 0.97M |
-| Health & Fitness | 34 | 0.66M |
+| Health & Fitness | 33 | 0.65M |
 | Education & Career | 6 | 0.53M |
 
 ## Topic mix of the last 15 episodes
 
+- FO597 · **Geopolitics & Defence** · Ex-CIA Officer On How China Conducts Espionage In America | Tracy Walder
 - FO596 · **Psychology & Self-Growth** · You Can Change Your Emotional Patterns In 30 Days | Mitesh & Indu
 - FO595 · **Other** · Corporate Is Becoming The Villain For The Youth | Sandeep Das
 - FO594 · **Psychology & Self-Growth** · The 3 Voice Techniques That Make People Listen to You | Roger Love
@@ -79,4 +80,3 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 - FO585 · **Money & Investing** · Ex-IMF Chief: The Truth About US Debt, Pakistan Loans & Inflation | Gita Gopinath
 - FO584 · **Psychology & Self-Growth** · How To Make The Next 10 Years The Best Years Of Your Life | Mel Robbins
 - FO583 · **Tech & AI** · Sam Altman On AI Revolution, Superintelligence & Future Of Humanity
-- FO582 · **Psychology & Self-Growth** · How To Become Elite At Anything: Bryson DeChambeau’s Framework

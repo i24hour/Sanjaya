@@ -1,6 +1,6 @@
 {
-  "next_episode": 597,
-  "based_on_episodes": 570,
+  "next_episode": 598,
+  "based_on_episodes": 571,
   "episodes_with_transcript": 553,
   "model": {
     "recent_weight": 0.65,
@@ -12,13 +12,13 @@
     "model": {
       "top1": 0.15833333333333333,
       "top3": 0.39166666666666666,
-      "logloss": 2.3995219860493084
+      "logloss": 2.3930733034724496
     },
     "baselines": {
       "Always the most common topic so far": {
         "top1": 0.09166666666666666,
         "top3": 0.425,
-        "logloss": 2.4418648166641295
+        "logloss": 2.4380053937478134
       },
       "Same topic as last episode": {
         "top1": 0.09166666666666666,
@@ -35,55 +35,55 @@
   "probabilities": [
     {
       "topic": "Psychology & Self-Growth",
-      "p": 0.2054
+      "p": 0.2028
     },
     {
       "topic": "Business & Startups",
-      "p": 0.1297
+      "p": 0.1285
     },
     {
       "topic": "Health & Fitness",
-      "p": 0.1172
+      "p": 0.1161
     },
     {
       "topic": "Money & Investing",
-      "p": 0.1137
+      "p": 0.1125
     },
     {
       "topic": "Geopolitics & Defence",
-      "p": 0.1025
+      "p": 0.1119
     },
     {
       "topic": "Politics & Governance",
-      "p": 0.0696
+      "p": 0.0688
     },
     {
       "topic": "Tech & AI",
-      "p": 0.0662
+      "p": 0.0654
     },
     {
       "topic": "Entertainment & Celebrities",
-      "p": 0.0532
+      "p": 0.0529
     },
     {
       "topic": "Crime & Dark Side",
-      "p": 0.0364
+      "p": 0.0361
     },
     {
       "topic": "Education & Career",
-      "p": 0.0355
+      "p": 0.0352
     },
     {
       "topic": "Sports",
-      "p": 0.0316
+      "p": 0.0313
     },
     {
       "topic": "Other",
-      "p": 0.016
+      "p": 0.0158
     },
     {
       "topic": "Spirituality & Mysteries",
-      "p": 0.0137
+      "p": 0.0136
     },
     {
       "topic": "History & Culture",
@@ -112,14 +112,14 @@
       "prior_share": 0.0
     },
     {
+      "topic": "Business & Startups",
+      "recent_share": 0.12,
+      "prior_share": 0.11
+    },
+    {
       "topic": "Politics & Governance",
       "recent_share": 0.08,
       "prior_share": 0.07
-    },
-    {
-      "topic": "Business & Startups",
-      "recent_share": 0.12,
-      "prior_share": 0.12
     },
     {
       "topic": "Tech & AI",
@@ -137,14 +137,14 @@
       "prior_share": 0.01
     },
     {
-      "topic": "Geopolitics & Defence",
-      "recent_share": 0.12,
-      "prior_share": 0.13
-    },
-    {
       "topic": "Education & Career",
       "recent_share": 0.02,
       "prior_share": 0.04
+    },
+    {
+      "topic": "Geopolitics & Defence",
+      "recent_share": 0.12,
+      "prior_share": 0.14
     },
     {
       "topic": "Health & Fitness",
