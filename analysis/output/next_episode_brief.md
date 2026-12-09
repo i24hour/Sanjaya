@@ -1,18 +1,18 @@
-# Next-episode brief: FO598
+# Next-episode brief: FO599
 
-*Prepared from the Sanjaya ontology: 571 episodes, 553 transcripts, 482 guests, 40 tracked entities. Every number below can be traced back to episode rows in `output/sanjaya.db`.*
+*Prepared from the Sanjaya ontology: 572 episodes, 553 transcripts, 483 guests, 40 tracked entities. Every number below can be traced back to episode rows in `output/sanjaya.db`.*
 
 ## The call
 
-- **Most likely topic:** Psychology & Self-Growth (20%), then Business & Startups (13%) and Health & Fitness (12%).
-- **Language:** Hindi, 56% likely.
-- **Guest type:** Expert / other (37%), then Doctor / health expert (16%).
+- **Most likely topic:** Psychology & Self-Growth (20%), then Business & Startups (14%) and Health & Fitness (11%).
+- **Language:** Hindi, 61% likely.
+- **Guest type:** Expert / other (36%), then Doctor / health expert (16%).
 
 **Three most likely episode profiles** (likely topic + the guest type and entities that go with it in recent episodes; these are hypotheses, not leaks):
 
 1. **Psychology & Self-Growth** (20%): guest most likely outside the usual categories, in Hindi, likely touching on Marriage, AI, Anxiety / depression, USA.
-2. **Business & Startups** (13%): guest most likely a founder / business leader, in Hindi, likely touching on USA, AI, Startup funding, China.
-3. **Health & Fitness** (12%): guest most likely a doctor / health expert, in Hindi, likely touching on Dopamine, Anxiety / depression, Diabetes / sugar, AI.
+2. **Business & Startups** (14%): guest most likely a founder / business leader, in Hindi, likely touching on USA, AI, Startup funding, China.
+3. **Health & Fitness** (11%): guest most likely a doctor / health expert, in Hindi, likely touching on Dopamine, Anxiety / depression, Diabetes / sugar, AI.
 
 ## Live track record
 
@@ -26,6 +26,7 @@ Each forecast is logged in `output/prediction_log.csv` and scored once the episo
 | FO595 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Money & Investing | no | not known yet |
 | FO596 | Psychology & Self-Growth, Business & Startups, Money & Investing | Psychology & Self-Growth | yes | not known yet |
 | FO597 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Geopolitics & Defence | no | not known yet |
+| FO598 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Business & Startups | yes | not known yet |
 
 
 ## Confidence: how this model did on past episodes
@@ -34,14 +35,14 @@ Last 120 episodes, each predicted only from earlier ones; the blend weight (0% s
 
 | Method | Right first guess | Right in top 3 |
 |---|---|---|
-| Combined model (signals + trend) | 16% | 39% |
-| Signals model alone | 14% | 36% |
-| Trend model (previous forecast) | 16% | 39% |
-| Always the most common topic | 9% | 42% |
+| Combined model (signals + trend) | 16% | 40% |
+| Signals model alone | 14% | 37% |
+| Trend model (previous forecast) | 16% | 40% |
+| Always the most common topic | 10% | 43% |
 
 **What this shows:** the extra signals (views, how long since a topic last appeared, what came last) did not beat the simple recent-trend model when tested on past episodes, so the validation step gave them no weight. The forecast below is the trend model's, and the signals are shown as context, not as drivers.
 
-Language of the next episode: right 73% of the time, vs 70% for "same language as last episode".
+Language of the next episode: right 72% of the time, vs 71% for "same language as last episode".
 
 ## Signals behind the call
 
@@ -49,12 +50,12 @@ Language of the next episode: right 73% of the time, vs 70% for "same language a
 
 | Topic | Last 20 | Last 100 |
 |---|---|---|
-| Psychology & Self-Growth | 35% | 23% |
+| Psychology & Self-Growth | 30% | 23% |
 | Geopolitics & Defence | 15% | 15% |
+| Business & Startups | 15% | 11% |
 | Politics & Governance | 10% | 8% |
 | Tech & AI | 10% | 7% |
 | Money & Investing | 10% | 11% |
-| Business & Startups | 10% | 10% |
 | Health & Fitness | 5% | 11% |
 | Other | 5% | 1% |
 
@@ -62,11 +63,10 @@ Language of the next episode: right 73% of the time, vs 70% for "same language a
 
 | Topic | Episodes | Median views | vs channel |
 |---|---|---|---|
-| Health & Fitness | 3 | 1.60M | 1.60× |
+| Health & Fitness | 3 | 1.70M | 1.70× |
 | Geopolitics & Defence | 6 | 1.18M | 1.18× |
 | Psychology & Self-Growth | 11 | 1.00M | 1.00× |
-| Business & Startups | 6 | 0.99M | 0.99× |
-| Tech & AI | 3 | 0.99M | 0.99× |
+| Business & Startups | 7 | 0.99M | 0.99× |
 | Money & Investing | 5 | 0.82M | 0.82× |
 
 Topics with fewer than 3 recent episodes are left out: one episode is not a trend.
@@ -75,12 +75,12 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 
 | Topic | Episodes since last | Usual gap | Overdue factor |
 |---|---|---|---|
-| Entertainment & Celebrities | 57 | 8 | 6.7× |
-| Sports | 47 | 16 | 3.0× |
-| Crime & Dark Side | 22 | 16 | 1.4× |
-| Education & Career | 23 | 19 | 1.2× |
-| Tech & AI | 8 | 9 | 0.9× |
-| Health & Fitness | 7 | 8 | 0.8× |
+| Entertainment & Celebrities | 58 | 8 | 6.8× |
+| Sports | 48 | 16 | 3.1× |
+| Crime & Dark Side | 23 | 16 | 1.5× |
+| Education & Career | 24 | 19 | 1.3× |
+| Tech & AI | 9 | 9 | 1.0× |
+| Health & Fitness | 8 | 8 | 0.9× |
 
 **4. Rising in the conversations** (mentions per 1,000 words, last 30 transcribed episodes vs the 120 before; only entities that come up in at least 10% of recent episodes)
 
@@ -118,16 +118,16 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 
 ## Last 10 episodes (the most recent context)
 
-- FO597 · Geopolitics & Defence · ? · 0.60M · Ex-CIA Officer On How China Conducts Espionage In America | Tracy Walder
+- FO598 · Business & Startups · ? · 0.25M · Business Playbook That Worked Yesterday Will Fail Tomorrow | Varun Jha
+- FO597 · Geopolitics & Defence · ? · 0.90M · CIA’s Most Dangerous Missions: Bin Laden, Iraq & Terrorism | Tracy Walder
 - FO596 · Psychology & Self-Growth · ? · views n/a · You Can Change Your Emotional Patterns In 30 Days | Mitesh & Indu
 - FO595 · Other · ? · views n/a · Corporate Is Becoming The Villain For The Youth | Sandeep Das
-- FO594 · Psychology & Self-Growth · ? · 0.95M · The 3 Voice Techniques That Make People Listen to You | Roger Love
+- FO594 · Psychology & Self-Growth · ? · 0.99M · The 3 Voice Techniques That Make People Listen to You | Roger Love
 - FO593 · Politics & Governance · ? · views n/a · What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain
-- FO592 · Business & Startups · ? · 1.70M · How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla
+- FO592 · Business & Startups · ? · 1.80M · How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla
 - FO591 · Money & Investing · ? · views n/a · How Shadow Economy Shapes Trade, Politics, Money & Power | Mariana Van Zeller
-- FO590 · Health & Fitness · English · 1.60M · How Successful People Train Their Brain Differently | Dr. Daniel Amen
-- FO589 · Tech & AI · English · 0.99M · Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri
-- FO588 · Psychology & Self-Growth · English · views n/a · Why People Ignore You: The Communication Mistakes You Need To Fix | Vinh Giang
+- FO590 · Health & Fitness · English · 1.70M · How Successful People Train Their Brain Differently | Dr. Daniel Amen
+- FO589 · Tech & AI · English · 1.00M · Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri
 
 ## Limits
 
