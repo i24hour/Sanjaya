@@ -1,13 +1,13 @@
 # Raj Shamani's *Figuring Out*: what he talks about, what works, what's next
 
-Built from 646 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 572 numbered podcast episodes (FO1 to FO598), 553 of them with a transcript.
+Built from 647 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 573 numbered podcast episodes (FO1 to FO599), 553 of them with a transcript.
 
 ## Key findings
 
 1. **The show has moved from business to the mind.** Psychology & Self-Growth went from 16% to 30% of episodes (last 50 vs the 100 before), while Business, Money and Health shrank.
 2. **The language has swung back to English.** English-language episodes went from 71% in FO1–100 down to 7% in FO201–300 (the Hindi, Indian-guest era) and back up to 73% in FO501–600, as foreign guests took over. Hindi and English episodes get about the same median views.
-3. **What gets watched isn't what he makes most.** Among topics with 5+ recent episodes, Crime & Dark Side (2.25M median) and Geopolitics & Defence (1.75M) lead; Education & Career trails at 0.53M. Geopolitics is 10% of episodes but 20% of views, while Health is 16% of episodes and 11% of views.
-4. **Longer episodes get more views.** Episodes over 2 hours have a 1.40M median, against 0.76M for 1–1.5 hours (likely partly because bigger guests get longer conversations).
+3. **What gets watched isn't what he makes most.** Among topics with 5+ recent episodes, Crime & Dark Side (2.25M median) and Geopolitics & Defence (1.80M) lead; Education & Career trails at 0.53M. Geopolitics is 10% of episodes but 20% of views, while Health is 16% of episodes and 11% of views.
+4. **Longer episodes get more views.** Episodes over 2 hours have a 1.40M median, against 0.77M for 1–1.5 hours (likely partly because bigger guests get longer conversations).
 5. **Next episode:** most likely Psychology & Self-Growth (20%), then Business & Startups and Health & Fitness. Topic choice is only weakly predictable (16% first-guess accuracy vs 10% for the obvious baseline).
 
 ## 1. What the show is about
@@ -27,7 +27,7 @@ Built from 646 channel videos: 618 transcripts downloaded, 18 videos with no tra
 | Sports | 19 | 3% |
 | Spirituality & Mysteries | 3 | 1% |
 | History & Culture | 3 | 1% |
-| Other | 1 | 0% |
+| Other | 2 | 0% |
 
 Each episode gets the topic its title and transcript score highest on (keywords in English, Hindi and Hinglish). Check of reliability: tagging from the transcript alone agrees with tagging from the title alone for two thirds of episodes, and the title's topic is in the transcript's top two for about 85%, for both Hindi and English episodes.
 
@@ -40,7 +40,7 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Health & Fitness | 2% | 17% | 19% | 17% | 18% | 11% |
 | Money & Investing | 18% | 12% | 7% | 12% | 14% | 11% |
 | Entertainment & Celebrities | 8% | 5% | 15% | 10% | 9% | 3% |
-| Geopolitics & Defence | 0% | 7% | 8% | 9% | 7% | 16% |
+| Geopolitics & Defence | 0% | 7% | 8% | 9% | 7% | 15% |
 | Politics & Governance | 3% | 8% | 4% | 4% | 6% | 7% |
 | Tech & AI | 7% | 1% | 1% | 4% | 9% | 6% |
 | Education & Career | 7% | 5% | 4% | 3% | 3% | 3% |
@@ -48,39 +48,40 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Sports | 0% | 1% | 5% | 5% | 5% | 3% |
 | Spirituality & Mysteries | 1% | 0% | 0% | 1% | 0% | 1% |
 | History & Culture | 1% | 1% | 0% | 0% | 1% | 0% |
-| Other | 0% | 0% | 0% | 0% | 0% | 1% |
+| Other | 0% | 0% | 0% | 0% | 0% | 2% |
 | *English-language episodes* | 71% | 31% | 7% | 12% | 18% | 73% |
-| *Median views* | 0.25M | 0.72M | 0.92M | 1.10M | 0.94M | 1.00M |
+| *Median views* | 0.25M | 0.72M | 0.93M | 1.10M | 0.94M | 1.00M |
 
 ## 3. What gets watched (last 200 episodes)
 
 | Topic | Episodes | Median views | Share of episodes | Share of all views |
 |---|---|---|---|---|
 | Crime & Dark Side | 6 | 2.25M | 3% | 5% |
-| Geopolitics & Defence | 20 | 1.75M | 10% | 20% |
+| Geopolitics & Defence | 20 | 1.80M | 10% | 20% |
 | Tech & AI | 11 | 1.40M | 6% | 6% |
 | Sports | 12 | 1.40M | 6% | 4% |
-| Psychology & Self-Growth | 33 | 1.30M | 16% | 15% |
 | Politics & Governance | 7 | 1.30M | 4% | 5% |
+| Psychology & Self-Growth | 33 | 1.30M | 16% | 15% |
 | Money & Investing | 30 | 1.05M | 15% | 17% |
 | Entertainment & Celebrities | 16 | 0.98M | 8% | 8% |
-| Business & Startups | 26 | 0.94M | 13% | 7% |
+| Business & Startups | 25 | 0.98M | 12% | 7% |
 | Health & Fitness | 33 | 0.66M | 16% | 11% |
 | Education & Career | 6 | 0.53M | 3% | 1% |
+| Other | 1 | 0.36M | 0% | 0% |
 
 Topics whose share of views beats their share of episodes are under-served by the show; the reverse are over-served. Topics with fewer than 5 episodes are too thin to read much into.
 
 | Episode language | Episodes | Median views |
 |---|---|---|
-| English | 62 | 1.00M |
+| English | 61 | 1.00M |
 | Hindi | 132 | 1.10M |
 
 | Episode length | Episodes | Median views |
 |---|---|---|
-| under 1h | 9 | 0.67M |
-| 1–1.5h | 77 | 0.76M |
+| under 1h | 8 | 0.67M |
+| 1–1.5h | 77 | 0.77M |
 | 1.5–2h | 76 | 1.40M |
-| over 2h | 38 | 1.40M |
+| over 2h | 39 | 1.40M |
 
 **Ten most-watched episodes**
 
@@ -125,7 +126,7 @@ Independent of the topic list above: an unsupervised model (NMF) groups transcri
 - 17 episodes: बॉल, प्लेयर, बैटिंग, आईपीएल, विराट, कैप्टन, प्लेयर्स, बॉलर, खेलना
 - 11 episodes: गाने, गाना, सॉन्ग, सिंगर, आर्टिस्ट, सिंगिंग, एल्बम, पंजाबी, सिंगर्स
 
-## 5. Forecast for FO599
+## 5. Forecast for FO600
 
 | Topic | Probability |
 |---|---|
@@ -140,8 +141,8 @@ Tested on the last 120 episodes, each predicted only from the episodes before it
 
 | Method | Right first guess | Right in top 3 |
 |---|---|---|
-| Forecast model | 16% | 40% |
-| Always the most common topic so far | 10% | 43% |
+| Forecast model | 16% | 39% |
+| Always the most common topic so far | 10% | 42% |
 | Same topic as last episode | 9% | 31% |
 | Random guess | 7% | 21% |
 
