@@ -1,8 +1,8 @@
 # Raj Shamani: what's the next episode about?
 
-Based on 573 *Figuring Out* episodes (FO1 to FO599). Transcripts used for 553 of them; the rest are tagged from the title alone.
+Based on 574 *Figuring Out* episodes (FO1 to FO600). Transcripts used for 553 of them; the rest are tagged from the title alone.
 
-## Forecast for FO600
+## Forecast for FO601
 
 | Topic | Probability |
 |---|---|
@@ -13,7 +13,7 @@ Based on 573 *Figuring Out* episodes (FO1 to FO599). Transcripts used for 553 of
 | Geopolitics & Defence | 11% |
 | Politics & Governance | 7% |
 
-Last episode: FO599, *Never Ignore These Signs in the Person You Want to Marry | Gaurav Gill*, tagged **Other**.
+Last episode: FO600, *Inside A UFC Fighter's Life: Violence, Training & 130+ Fights | Carlos Prates*, tagged **Crime & Dark Side**.
 
 ## How good is this? (tested on the last 120 episodes)
 
@@ -21,9 +21,9 @@ Each of those episodes was predicted using only the episodes before it. Settings
 
 | Method | Right first guess | Right in top 3 |
 |---|---|---|
-| **This model** | **16%** | **39%** |
+| **This model** | **16%** | **38%** |
 | Always the most common topic so far | 10% | 42% |
-| Same topic as last episode | 9% | 31% |
+| Same topic as last episode | 8% | 30% |
 | Random guess | 7% | 21% |
 
 Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follows the last topic, rest all-time mix.
@@ -34,15 +34,15 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 |---|---|---|---|
 | Psychology & Self-Growth | 30% | 16% | +14 pts |
 | Other | 4% | 0% | +4 pts |
+| Crime & Dark Side | 6% | 2% | +4 pts |
 | Spirituality & Mysteries | 2% | 0% | +2 pts |
-| Crime & Dark Side | 4% | 2% | +2 pts |
 | Politics & Governance | 8% | 7% | +1 pts |
 | Business & Startups | 12% | 12% | +0 pts |
 | Tech & AI | 8% | 8% | +0 pts |
-| Sports | 2% | 3% | -1 pts |
 | History & Culture | 0% | 1% | -1 pts |
+| Health & Fitness | 10% | 12% | -2 pts |
 | Education & Career | 2% | 4% | -2 pts |
-| Health & Fitness | 10% | 13% | -3 pts |
+| Sports | 0% | 4% | -4 pts |
 | Geopolitics & Defence | 10% | 15% | -5 pts |
 | Money & Investing | 8% | 13% | -5 pts |
 | Entertainment & Celebrities | 0% | 6% | -6 pts |
@@ -58,14 +58,15 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 | Politics & Governance | 7 | 1.30M |
 | Psychology & Self-Growth | 33 | 1.30M |
 | Money & Investing | 30 | 1.05M |
+| Other | 1 | 1.00M |
 | Entertainment & Celebrities | 16 | 0.98M |
 | Business & Startups | 25 | 0.98M |
 | Health & Fitness | 33 | 0.66M |
 | Education & Career | 6 | 0.53M |
-| Other | 1 | 0.36M |
 
 ## Topic mix of the last 15 episodes
 
+- FO600 · **Crime & Dark Side** · Inside A UFC Fighter's Life: Violence, Training & 130+ Fights | Carlos Prates
 - FO599 · **Other** · Never Ignore These Signs in the Person You Want to Marry | Gaurav Gill
 - FO598 · **Business & Startups** · The Business Lessons I Learned From Scaling Major Startups | Varun Jha
 - FO597 · **Geopolitics & Defence** · CIA’s Most Dangerous Missions: Bin Laden, Iraq & Terr*rism | Tracy Walder
@@ -80,4 +81,3 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 - FO588 · **Psychology & Self-Growth** · Why People Ignore You: The Communication Mistakes You Need To Fix | Vinh Giang
 - FO587 · **Business & Startups** · How To Market Anything In 2027: Creators, Triggers & Communities | Kent Yoshimura
 - FO586 · **Psychology & Self-Growth** · Psychology Of Billionaires, Extreme Ambition & Secrets Of Success | Joe Hudson
-- FO585 · **Money & Investing** · Ex-IMF Chief: The Truth About US Debt, Pakistan Loans & Inflation | Gita Gopinath

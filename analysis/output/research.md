@@ -1,6 +1,6 @@
 # Raj Shamani's *Figuring Out*: what he talks about, what works, what's next
 
-Built from 647 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 573 numbered podcast episodes (FO1 to FO599), 553 of them with a transcript.
+Built from 648 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 574 numbered podcast episodes (FO1 to FO600), 553 of them with a transcript.
 
 ## Key findings
 
@@ -23,7 +23,7 @@ Built from 647 channel videos: 618 transcripts downloaded, 18 videos with no tra
 | Politics & Governance | 32 | 6% |
 | Tech & AI | 27 | 5% |
 | Education & Career | 24 | 4% |
-| Crime & Dark Side | 22 | 4% |
+| Crime & Dark Side | 23 | 4% |
 | Sports | 19 | 3% |
 | Spirituality & Mysteries | 3 | 1% |
 | History & Culture | 3 | 1% |
@@ -36,7 +36,7 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Topic | FO1–100 | FO101–200 | FO201–300 | FO301–400 | FO401–500 | FO501–600 |
 |---|---|---|---|---|---|---|
 | Business & Startups | 42% | 25% | 12% | 12% | 10% | 10% |
-| Psychology & Self-Growth | 8% | 15% | 18% | 18% | 12% | 24% |
+| Psychology & Self-Growth | 8% | 15% | 18% | 18% | 12% | 23% |
 | Health & Fitness | 2% | 17% | 19% | 17% | 18% | 11% |
 | Money & Investing | 18% | 12% | 7% | 12% | 14% | 11% |
 | Entertainment & Celebrities | 8% | 5% | 15% | 10% | 9% | 3% |
@@ -44,7 +44,7 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Politics & Governance | 3% | 8% | 4% | 4% | 6% | 7% |
 | Tech & AI | 7% | 1% | 1% | 4% | 9% | 6% |
 | Education & Career | 7% | 5% | 4% | 3% | 3% | 3% |
-| Crime & Dark Side | 4% | 2% | 6% | 4% | 4% | 2% |
+| Crime & Dark Side | 4% | 2% | 6% | 4% | 4% | 3% |
 | Sports | 0% | 1% | 5% | 5% | 5% | 3% |
 | Spirituality & Mysteries | 1% | 0% | 0% | 1% | 0% | 1% |
 | History & Culture | 1% | 1% | 0% | 0% | 1% | 0% |
@@ -61,13 +61,13 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Tech & AI | 11 | 1.40M | 6% | 6% |
 | Sports | 12 | 1.40M | 6% | 4% |
 | Politics & Governance | 7 | 1.30M | 4% | 5% |
-| Psychology & Self-Growth | 33 | 1.30M | 16% | 15% |
+| Psychology & Self-Growth | 33 | 1.30M | 16% | 14% |
 | Money & Investing | 30 | 1.05M | 15% | 17% |
+| Other | 1 | 1.00M | 0% | 0% |
 | Entertainment & Celebrities | 16 | 0.98M | 8% | 8% |
 | Business & Startups | 25 | 0.98M | 12% | 7% |
 | Health & Fitness | 33 | 0.66M | 16% | 11% |
 | Education & Career | 6 | 0.53M | 3% | 1% |
-| Other | 1 | 0.36M | 0% | 0% |
 
 Topics whose share of views beats their share of episodes are under-served by the show; the reverse are over-served. Topics with fewer than 5 episodes are too thin to read much into.
 
@@ -126,7 +126,7 @@ Independent of the topic list above: an unsupervised model (NMF) groups transcri
 - 17 episodes: बॉल, प्लेयर, बैटिंग, आईपीएल, विराट, कैप्टन, प्लेयर्स, बॉलर, खेलना
 - 11 episodes: गाने, गाना, सॉन्ग, सिंगर, आर्टिस्ट, सिंगिंग, एल्बम, पंजाबी, सिंगर्स
 
-## 5. Forecast for FO600
+## 5. Forecast for FO601
 
 | Topic | Probability |
 |---|---|
@@ -141,9 +141,9 @@ Tested on the last 120 episodes, each predicted only from the episodes before it
 
 | Method | Right first guess | Right in top 3 |
 |---|---|---|
-| Forecast model | 16% | 39% |
+| Forecast model | 16% | 38% |
 | Always the most common topic so far | 10% | 42% |
-| Same topic as last episode | 9% | 31% |
+| Same topic as last episode | 8% | 30% |
 | Random guess | 7% | 21% |
 
 The next topic is only weakly predictable: the model's first guess is right about one time in 6. It is best read as a ranking of likely topics, not a call.
