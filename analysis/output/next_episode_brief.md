@@ -54,23 +54,22 @@ Language of the next episode: right 74% of the time, vs 71% for "same language a
 |---|---|---|
 | Psychology & Self-Growth | 30% | 23% |
 | Business & Startups | 15% | 10% |
+| Other | 15% | 3% |
 | Geopolitics & Defence | 10% | 15% |
 | Tech & AI | 10% | 7% |
 | Money & Investing | 10% | 11% |
-| Other | 10% | 2% |
 | Health & Fitness | 5% | 11% |
 | Politics & Governance | 5% | 7% |
-| Crime & Dark Side | 5% | 3% |
 
-**2. What's drawing views** (last 60 episodes, median views vs the channel's median of 1.00M)
+**2. What's drawing views** (last 60 episodes, median views vs the channel's median of 1.15M)
 
 | Topic | Episodes | Median views | vs channel |
 |---|---|---|---|
-| Health & Fitness | 3 | 1.70M | 1.70× |
-| Geopolitics & Defence | 6 | 1.20M | 1.20× |
-| Psychology & Self-Growth | 11 | 1.00M | 1.00× |
-| Business & Startups | 6 | 0.99M | 0.99× |
-| Money & Investing | 5 | 0.82M | 0.82× |
+| Health & Fitness | 3 | 1.80M | 1.57× |
+| Geopolitics & Defence | 6 | 1.25M | 1.09× |
+| Business & Startups | 6 | 1.20M | 1.04× |
+| Psychology & Self-Growth | 10 | 1.00M | 0.87× |
+| Money & Investing | 5 | 0.82M | 0.72× |
 
 Topics with fewer than 3 recent episodes are left out: one episode is not a trend.
 
@@ -80,10 +79,10 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 |---|---|---|---|
 | Entertainment & Celebrities | 60 | 8 | 7.1× |
 | Sports | 50 | 16 | 3.2× |
+| Crime & Dark Side | 25 | 16 | 1.6× |
 | Education & Career | 26 | 19 | 1.4× |
 | Psychology & Self-Growth | 4 | 3 | 1.3× |
 | Tech & AI | 11 | 9 | 1.2× |
-| Health & Fitness | 10 | 8 | 1.2× |
 
 **4. Rising in the conversations** (mentions per 1,000 words, last 30 transcribed episodes vs the 120 before; only entities that come up in at least 10% of recent episodes)
 
@@ -120,10 +119,10 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 
 ## Last 10 episodes (the most recent context)
 
-- FO600 · Crime & Dark Side · ? · views n/a · Inside A UFC Fighter's Life: Violence, Training & 130+ Fights | Carlos Prates
-- FO599 · Other · ? · 1.00M · Never Ignore These Signs in the Person You Want to Marry | Gaurav Gill
-- FO598 · Business & Startups · ? · 0.93M · The Business Lessons I Learned From Scaling Major Startups | Varun Jha
-- FO597 · Geopolitics & Defence · ? · 1.00M · CIA’s Most Dangerous Missions: Bin Laden, Iraq & Terr*rism | Tracy Walder
+- FO600 · Other · ? · views n/a · UFC Fighter Carlos Prates On His Deadly Punch, Street Fights & Fear
+- FO599 · Other · ? · 1.20M · Never Ignore These Signs in the Person You Want to Marry | Gaurav Gill
+- FO598 · Business & Startups · ? · 1.40M · The Business Lessons I Learned From Scaling Major Startups | Varun Jha
+- FO597 · Geopolitics & Defence · ? · 1.10M · CIA’s Most Dangerous Missions: Bin Laden, Iraq & Terr*rism | Tracy Walder
 - FO596 · Psychology & Self-Growth · ? · views n/a · You Can Change Your Emotional Patterns In 30 Days | Mitesh & Indu
 - FO595 · Other · ? · views n/a · Corporate Is Becoming The Villain For The Youth | Sandeep Das
 - FO594 · Psychology & Self-Growth · ? · 1.00M · The 3 Voice Techniques That Make People Listen to You | Roger Love

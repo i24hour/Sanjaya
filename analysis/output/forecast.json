@@ -12,18 +12,18 @@
     "model": {
       "top1": 0.15833333333333333,
       "top3": 0.38333333333333336,
-      "logloss": 2.41717402534892
+      "logloss": 2.419739571487176
     },
     "baselines": {
       "Always the most common topic so far": {
         "top1": 0.1,
         "top3": 0.4166666666666667,
-        "logloss": 2.4672827554452885
+        "logloss": 2.484256771505797
       },
       "Same topic as last episode": {
-        "top1": 0.08333333333333333,
-        "top3": 0.3,
-        "logloss": 4.470686622555774
+        "top1": 0.09166666666666666,
+        "top3": 0.30833333333333335,
+        "logloss": 4.431001839765793
       },
       "Random guess": {
         "top1": 0.07142857142857142,
@@ -66,8 +66,12 @@
       "p": 0.0518
     },
     {
+      "topic": "Other",
+      "p": 0.0363
+    },
+    {
       "topic": "Crime & Dark Side",
-      "p": 0.0457
+      "p": 0.0351
     },
     {
       "topic": "Education & Career",
@@ -76,10 +80,6 @@
     {
       "topic": "Sports",
       "p": 0.0305
-    },
-    {
-      "topic": "Other",
-      "p": 0.0257
     },
     {
       "topic": "Spirituality & Mysteries",
@@ -98,18 +98,18 @@
     },
     {
       "topic": "Other",
-      "recent_share": 0.04,
-      "prior_share": 0.0
-    },
-    {
-      "topic": "Crime & Dark Side",
       "recent_share": 0.06,
-      "prior_share": 0.02
+      "prior_share": 0.0
     },
     {
       "topic": "Spirituality & Mysteries",
       "recent_share": 0.02,
       "prior_share": 0.0
+    },
+    {
+      "topic": "Crime & Dark Side",
+      "recent_share": 0.04,
+      "prior_share": 0.02
     },
     {
       "topic": "Politics & Governance",

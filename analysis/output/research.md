@@ -23,11 +23,11 @@ Built from 648 channel videos: 618 transcripts downloaded, 18 videos with no tra
 | Politics & Governance | 32 | 6% |
 | Tech & AI | 27 | 5% |
 | Education & Career | 24 | 4% |
-| Crime & Dark Side | 23 | 4% |
+| Crime & Dark Side | 22 | 4% |
 | Sports | 19 | 3% |
 | Spirituality & Mysteries | 3 | 1% |
 | History & Culture | 3 | 1% |
-| Other | 2 | 0% |
+| Other | 3 | 1% |
 
 Each episode gets the topic its title and transcript score highest on (keywords in English, Hindi and Hinglish). Check of reliability: tagging from the transcript alone agrees with tagging from the title alone for two thirds of episodes, and the title's topic is in the transcript's top two for about 85%, for both Hindi and English episodes.
 
@@ -44,11 +44,11 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Politics & Governance | 3% | 8% | 4% | 4% | 6% | 7% |
 | Tech & AI | 7% | 1% | 1% | 4% | 9% | 6% |
 | Education & Career | 7% | 5% | 4% | 3% | 3% | 3% |
-| Crime & Dark Side | 4% | 2% | 6% | 4% | 4% | 3% |
+| Crime & Dark Side | 4% | 2% | 6% | 4% | 4% | 2% |
 | Sports | 0% | 1% | 5% | 5% | 5% | 3% |
 | Spirituality & Mysteries | 1% | 0% | 0% | 1% | 0% | 1% |
 | History & Culture | 1% | 1% | 0% | 0% | 1% | 0% |
-| Other | 0% | 0% | 0% | 0% | 0% | 2% |
+| Other | 0% | 0% | 0% | 0% | 0% | 3% |
 | *English-language episodes* | 71% | 31% | 7% | 12% | 18% | 73% |
 | *Median views* | 0.25M | 0.72M | 0.93M | 1.10M | 0.94M | 1.00M |
 
@@ -58,14 +58,14 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 |---|---|---|---|---|
 | Crime & Dark Side | 6 | 2.25M | 3% | 5% |
 | Geopolitics & Defence | 20 | 1.80M | 10% | 20% |
+| Sports | 12 | 1.45M | 6% | 4% |
 | Tech & AI | 11 | 1.40M | 6% | 6% |
-| Sports | 12 | 1.40M | 6% | 4% |
+| Psychology & Self-Growth | 32 | 1.35M | 16% | 14% |
 | Politics & Governance | 7 | 1.30M | 4% | 5% |
-| Psychology & Self-Growth | 33 | 1.30M | 16% | 14% |
+| Other | 1 | 1.20M | 0% | 0% |
 | Money & Investing | 30 | 1.05M | 15% | 17% |
-| Other | 1 | 1.00M | 0% | 0% |
+| Business & Startups | 26 | 0.98M | 13% | 7% |
 | Entertainment & Celebrities | 16 | 0.98M | 8% | 8% |
-| Business & Startups | 25 | 0.98M | 12% | 7% |
 | Health & Fitness | 33 | 0.66M | 16% | 11% |
 | Education & Career | 6 | 0.53M | 3% | 1% |
 
@@ -78,9 +78,9 @@ Topics whose share of views beats their share of episodes are under-served by th
 
 | Episode length | Episodes | Median views |
 |---|---|---|
-| under 1h | 8 | 0.67M |
+| under 1h | 9 | 0.67M |
 | 1–1.5h | 77 | 0.77M |
-| 1.5–2h | 76 | 1.40M |
+| 1.5–2h | 75 | 1.40M |
 | over 2h | 39 | 1.40M |
 
 **Ten most-watched episodes**
@@ -143,7 +143,7 @@ Tested on the last 120 episodes, each predicted only from the episodes before it
 |---|---|---|
 | Forecast model | 16% | 38% |
 | Always the most common topic so far | 10% | 42% |
-| Same topic as last episode | 8% | 30% |
+| Same topic as last episode | 9% | 31% |
 | Random guess | 7% | 21% |
 
 The next topic is only weakly predictable: the model's first guess is right about one time in 6. It is best read as a ranking of likely topics, not a call.

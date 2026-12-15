@@ -9,17 +9,17 @@
     "Politics & Governance": 0.0664,
     "Tech & AI": 0.0631,
     "Entertainment & Celebrities": 0.0518,
-    "Crime & Dark Side": 0.0457,
+    "Other": 0.0363,
+    "Crime & Dark Side": 0.0351,
     "Education & Career": 0.0344,
     "Sports": 0.0305,
-    "Other": 0.0257,
     "Spirituality & Mysteries": 0.0133,
     "History & Culture": 0.0092
   },
   "p_english": 0.296,
   "guest_type_probabilities": {
-    "Expert / other": 0.3744,
-    "Doctor / health expert": 0.1523,
+    "Expert / other": 0.3747,
+    "Doctor / health expert": 0.1519,
     "Founder / business leader": 0.1203,
     "Military / intelligence": 0.1051,
     "Investor / finance expert": 0.0962,
@@ -33,17 +33,17 @@
     "Combined model (signals + trend)": {
       "top1": 0.15833333333333333,
       "top3": 0.38333333333333336,
-      "logloss": 2.41717402534892
+      "logloss": 2.419739571487176
     },
     "Signals model alone": {
       "top1": 0.11666666666666667,
       "top3": 0.325,
-      "logloss": 2.861544845580357
+      "logloss": 2.9138621373998963
     },
     "Trend model (previous forecast)": {
       "top1": 0.15833333333333333,
       "top3": 0.38333333333333336,
-      "logloss": 2.41717402534892
+      "logloss": 2.419739571487176
     },
     "Always the most common topic": {
       "top1": 0.1,
@@ -212,6 +212,12 @@
       "factor": 3.23
     },
     {
+      "topic": "Crime & Dark Side",
+      "since": 25,
+      "usual_gap": 15.5,
+      "factor": 1.61
+    },
+    {
       "topic": "Education & Career",
       "since": 26,
       "usual_gap": 19.0,
@@ -258,12 +264,6 @@
       "since": 2,
       "usual_gap": 8.5,
       "factor": 0.24
-    },
-    {
-      "topic": "Crime & Dark Side",
-      "since": 0,
-      "usual_gap": 19.0,
-      "factor": 0.0
     }
   ],
   "momentum": [
@@ -278,19 +278,9 @@
       "last100": 0.1
     },
     {
-      "topic": "Tech & AI",
-      "last20": 0.1,
-      "last100": 0.07
-    },
-    {
       "topic": "Other",
-      "last20": 0.1,
-      "last100": 0.02
-    },
-    {
-      "topic": "Money & Investing",
-      "last20": 0.1,
-      "last100": 0.11
+      "last20": 0.15,
+      "last100": 0.03
     },
     {
       "topic": "Geopolitics & Defence",
@@ -298,13 +288,13 @@
       "last100": 0.15
     },
     {
-      "topic": "Crime & Dark Side",
-      "last20": 0.05,
-      "last100": 0.03
+      "topic": "Tech & AI",
+      "last20": 0.1,
+      "last100": 0.07
     },
     {
-      "topic": "Health & Fitness",
-      "last20": 0.05,
+      "topic": "Money & Investing",
+      "last20": 0.1,
       "last100": 0.11
     },
     {
@@ -313,9 +303,9 @@
       "last100": 0.07
     },
     {
-      "topic": "History & Culture",
-      "last20": 0.0,
-      "last100": 0.01
+      "topic": "Health & Fitness",
+      "last20": 0.05,
+      "last100": 0.11
     },
     {
       "topic": "Entertainment & Celebrities",
@@ -333,41 +323,51 @@
       "last100": 0.03
     },
     {
+      "topic": "History & Culture",
+      "last20": 0.0,
+      "last100": 0.01
+    },
+    {
       "topic": "Spirituality & Mysteries",
       "last20": 0.0,
       "last100": 0.01
+    },
+    {
+      "topic": "Crime & Dark Side",
+      "last20": 0.0,
+      "last100": 0.02
     }
   ],
   "view_momentum": [
     {
       "topic": "Health & Fitness",
       "episodes": 3,
-      "median": 1700000.0,
-      "lift": 1.7
+      "median": 1800000.0,
+      "lift": 1.565
     },
     {
       "topic": "Geopolitics & Defence",
       "episodes": 6,
-      "median": 1200000.0,
-      "lift": 1.2
-    },
-    {
-      "topic": "Psychology & Self-Growth",
-      "episodes": 11,
-      "median": 1000000.0,
-      "lift": 1.0
+      "median": 1250000.0,
+      "lift": 1.087
     },
     {
       "topic": "Business & Startups",
       "episodes": 6,
-      "median": 994000.0,
-      "lift": 0.994
+      "median": 1200000.0,
+      "lift": 1.043
+    },
+    {
+      "topic": "Psychology & Self-Growth",
+      "episodes": 10,
+      "median": 1000000.0,
+      "lift": 0.87
     },
     {
       "topic": "Money & Investing",
       "episodes": 5,
-      "median": 822000.0,
-      "lift": 0.822
+      "median": 823000.0,
+      "lift": 0.716
     }
   ],
   "language_backtest": {
