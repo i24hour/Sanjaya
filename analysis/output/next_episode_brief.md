@@ -1,12 +1,12 @@
-# Next-episode brief: FO602
+# Next-episode brief: FO603
 
-*Prepared from the Sanjaya ontology: 575 episodes, 553 transcripts, 485 guests, 40 tracked entities. Every number below can be traced back to episode rows in `output/sanjaya.db`.*
+*Prepared from the Sanjaya ontology: 576 episodes, 553 transcripts, 485 guests, 40 tracked entities. Every number below can be traced back to episode rows in `output/sanjaya.db`.*
 
 ## The call
 
 - **Most likely topic:** Psychology & Self-Growth (20%), then Business & Startups (13%) and Health & Fitness (11%).
-- **Language:** Hindi, 72% likely.
-- **Guest type:** Expert / other (38%), then Doctor / health expert (15%).
+- **Language:** Hindi, 73% likely.
+- **Guest type:** Expert / other (39%), then Doctor / health expert (15%).
 
 **Three most likely episode profiles** (likely topic + the guest type and entities that go with it in recent episodes; these are hypotheses, not leaks):
 
@@ -30,6 +30,7 @@ Each forecast is logged in `output/prediction_log.csv` and scored once the episo
 | FO599 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Other | no | not known yet |
 | FO600 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Crime & Dark Side | no | not known yet |
 | FO601 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Tech & AI | no | not known yet |
+| FO602 | Psychology & Self-Growth, Business & Startups, Health & Fitness | Tech & AI | no | not known yet |
 
 
 ## Confidence: how this model did on past episodes
@@ -39,7 +40,7 @@ Last 120 episodes, each predicted only from earlier ones; the blend weight (0% s
 | Method | Right first guess | Right in top 3 |
 |---|---|---|
 | Combined model (signals + trend) | 17% | 39% |
-| Signals model alone | 12% | 28% |
+| Signals model alone | 10% | 28% |
 | Trend model (previous forecast) | 17% | 39% |
 | Always the most common topic | 10% | 42% |
 
@@ -53,8 +54,8 @@ Language of the next episode: right 74% of the time, vs 71% for "same language a
 
 | Topic | Last 20 | Last 100 |
 |---|---|---|
-| Psychology & Self-Growth | 35% | 24% |
-| Tech & AI | 15% | 7% |
+| Psychology & Self-Growth | 30% | 24% |
+| Tech & AI | 20% | 8% |
 | Business & Startups | 15% | 10% |
 | Money & Investing | 10% | 11% |
 | Other | 10% | 2% |
@@ -62,16 +63,16 @@ Language of the next episode: right 74% of the time, vs 71% for "same language a
 | Politics & Governance | 5% | 7% |
 | Geopolitics & Defence | 5% | 15% |
 
-**2. What's drawing views** (last 60 episodes, median views vs the channel's median of 1.20M)
+**2. What's drawing views** (last 60 episodes, median views vs the channel's median of 1.40M)
 
 | Topic | Episodes | Median views | vs channel |
 |---|---|---|---|
-| Health & Fitness | 3 | 1.80M | 1.50× |
-| Business & Startups | 6 | 1.25M | 1.04× |
-| Geopolitics & Defence | 6 | 1.25M | 1.04× |
-| Money & Investing | 4 | 1.11M | 0.93× |
-| Psychology & Self-Growth | 11 | 1.10M | 0.92× |
-| Tech & AI | 3 | 1.00M | 0.83× |
+| Health & Fitness | 3 | 1.80M | 1.29× |
+| Money & Investing | 3 | 1.40M | 1.00× |
+| Business & Startups | 6 | 1.25M | 0.89× |
+| Geopolitics & Defence | 6 | 1.25M | 0.89× |
+| Psychology & Self-Growth | 11 | 1.10M | 0.79× |
+| Tech & AI | 3 | 1.00M | 0.71× |
 
 Topics with fewer than 3 recent episodes are left out: one episode is not a trend.
 
@@ -79,12 +80,12 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 
 | Topic | Episodes since last | Usual gap | Overdue factor |
 |---|---|---|---|
-| Entertainment & Celebrities | 61 | 8 | 7.2× |
-| Sports | 51 | 16 | 3.3× |
-| Crime & Dark Side | 26 | 16 | 1.7× |
-| Education & Career | 27 | 19 | 1.4× |
-| Health & Fitness | 11 | 8 | 1.3× |
-| Money & Investing | 10 | 9 | 1.1× |
+| Entertainment & Celebrities | 62 | 8 | 7.3× |
+| Sports | 52 | 16 | 3.4× |
+| Crime & Dark Side | 27 | 16 | 1.7× |
+| Education & Career | 28 | 19 | 1.5× |
+| Health & Fitness | 12 | 8 | 1.4× |
+| Geopolitics & Defence | 5 | 4 | 1.2× |
 
 **4. Rising in the conversations** (mentions per 1,000 words, last 30 transcribed episodes vs the 120 before; only entities that come up in at least 10% of recent episodes)
 
@@ -111,26 +112,25 @@ Topics with fewer than 3 recent episodes are left out: one episode is not a tren
 
 **5. Guest types, last 30 episodes**
 
-- Expert / other: 18
+- Expert / other: 19
 - Military / intelligence: 4
 - Investor / finance expert: 2
 - Doctor / health expert: 2
 - Founder / business leader: 2
-- Academic / author / scientist: 1
 - Politician / official / diplomat: 1
 
 ## Last 10 episodes (the most recent context)
 
-- FO601 · Tech & AI · ? · 0.26M · The Invisible War For AI: Chips, Data & Global Power | Vinay Sinha
+- FO602 · Tech & AI · ? · views n/a · Get Rich With AI: Skills, Agents & Million-Dollar Opportunities | Vaibhav Sisinty
+- FO601 · Tech & AI · ? · 0.34M · Inside The AI Revolution: AMD, Nvidia & The Future Of Computing | Vinay Sinha
 - FO600 · Other · ? · views n/a · UFC Fighter Carlos Prates On His Deadly Punch, Street Fights & Fear
-- FO599 · Psychology & Self-Growth · ? · 1.30M · Watch This Before You Say Yes to Marriage | Gaurav Gill
+- FO599 · Psychology & Self-Growth · ? · 1.40M · Criminal Psychologist: Spot a Toxic or Violent Partner Early | Gaurav Gill
 - FO598 · Business & Startups · ? · 1.50M · The Business Lessons I Learned From Scaling Major Startups | Varun Jha
 - FO597 · Geopolitics & Defence · ? · 1.10M · CIA’s Most Dangerous Missions: Bin Laden, Iraq & Terr*rism | Tracy Walder
 - FO596 · Psychology & Self-Growth · ? · views n/a · You Can Change Your Emotional Patterns In 30 Days | Mitesh & Indu
 - FO595 · Other · ? · views n/a · Corporate Is Becoming The Villain For The Youth | Sandeep Das
 - FO594 · Psychology & Self-Growth · ? · 1.10M · The 3 Voice Techniques That Make People Listen to You | Roger Love
 - FO593 · Politics & Governance · ? · views n/a · What's Next For The World: Heatwaves, Water Crisis & Pollution | Sunita Narain
-- FO592 · Business & Startups · ? · 2.00M · How To Find Business Ideas, Identify Market Gaps & Make Money | Udit Chawla
 
 ## Limits
 

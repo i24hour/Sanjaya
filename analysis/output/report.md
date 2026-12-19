@@ -1,8 +1,8 @@
 # Raj Shamani: what's the next episode about?
 
-Based on 575 *Figuring Out* episodes (FO1 to FO601). Transcripts used for 553 of them; the rest are tagged from the title alone.
+Based on 576 *Figuring Out* episodes (FO1 to FO602). Transcripts used for 553 of them; the rest are tagged from the title alone.
 
-## Forecast for FO602
+## Forecast for FO603
 
 | Topic | Probability |
 |---|---|
@@ -11,9 +11,9 @@ Based on 575 *Figuring Out* episodes (FO1 to FO601). Transcripts used for 553 of
 | Health & Fitness | 11% |
 | Money & Investing | 11% |
 | Geopolitics & Defence | 11% |
-| Tech & AI | 7% |
+| Tech & AI | 8% |
 
-Last episode: FO601, *The Invisible War For AI: Chips, Data & Global Power | Vinay Sinha*, tagged **Tech & AI**.
+Last episode: FO602, *Get Rich With AI: Skills, Agents & Million-Dollar Opportunities | Vaibhav Sisinty*, tagged **Tech & AI**.
 
 ## How good is this? (tested on the last 120 episodes)
 
@@ -34,18 +34,18 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 |---|---|---|---|
 | Psychology & Self-Growth | 30% | 17% | +13 pts |
 | Other | 4% | 0% | +4 pts |
-| Tech & AI | 10% | 8% | +2 pts |
+| Tech & AI | 12% | 8% | +4 pts |
 | Spirituality & Mysteries | 2% | 0% | +2 pts |
 | Crime & Dark Side | 4% | 2% | +2 pts |
 | Politics & Governance | 8% | 7% | +1 pts |
 | Business & Startups | 12% | 12% | +0 pts |
+| Health & Fitness | 10% | 11% | -1 pts |
 | History & Culture | 0% | 1% | -1 pts |
-| Health & Fitness | 10% | 12% | -2 pts |
 | Education & Career | 2% | 4% | -2 pts |
 | Money & Investing | 8% | 12% | -4 pts |
 | Sports | 0% | 4% | -4 pts |
-| Geopolitics & Defence | 10% | 15% | -5 pts |
 | Entertainment & Celebrities | 0% | 6% | -6 pts |
+| Geopolitics & Defence | 8% | 16% | -8 pts |
 
 ## Which topics get watched (last 200 episodes, median views)
 
@@ -54,20 +54,21 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 | Crime & Dark Side | 6 | 2.25M |
 | Geopolitics & Defence | 20 | 1.80M |
 | Sports | 12 | 1.45M |
+| Psychology & Self-Growth | 33 | 1.40M |
 | Tech & AI | 12 | 1.35M |
-| Psychology & Self-Growth | 33 | 1.30M |
 | Politics & Governance | 7 | 1.30M |
 | Money & Investing | 30 | 1.05M |
 | Business & Startups | 25 | 0.99M |
 | Entertainment & Celebrities | 16 | 0.98M |
 | Health & Fitness | 33 | 0.67M |
-| Education & Career | 6 | 0.53M |
+| Education & Career | 6 | 0.54M |
 
 ## Topic mix of the last 15 episodes
 
-- FO601 · **Tech & AI** · The Invisible War For AI: Chips, Data & Global Power | Vinay Sinha
+- FO602 · **Tech & AI** · Get Rich With AI: Skills, Agents & Million-Dollar Opportunities | Vaibhav Sisinty
+- FO601 · **Tech & AI** · Inside The AI Revolution: AMD, Nvidia & The Future Of Computing | Vinay Sinha
 - FO600 · **Other** · UFC Fighter Carlos Prates On His Deadly Punch, Street Fights & Fear
-- FO599 · **Psychology & Self-Growth** · Watch This Before You Say Yes to Marriage | Gaurav Gill
+- FO599 · **Psychology & Self-Growth** · Criminal Psychologist: Spot a Toxic or Violent Partner Early | Gaurav Gill
 - FO598 · **Business & Startups** · The Business Lessons I Learned From Scaling Major Startups | Varun Jha
 - FO597 · **Geopolitics & Defence** · CIA’s Most Dangerous Missions: Bin Laden, Iraq & Terr*rism | Tracy Walder
 - FO596 · **Psychology & Self-Growth** · You Can Change Your Emotional Patterns In 30 Days | Mitesh & Indu
@@ -79,4 +80,3 @@ Model settings: 65% recent trend (half-life 40 episodes), 0% what usually follow
 - FO590 · **Health & Fitness** · How Successful People Train Their Brain Differently | Dr. Daniel Amen
 - FO589 · **Tech & AI** · Why AI Will Replace These Jobs: The Skills You Need Next | Sachin Puri
 - FO588 · **Psychology & Self-Growth** · Why People Ignore You: The Communication Mistakes You Need To Fix | Vinh Giang
-- FO587 · **Business & Startups** · How To Market Anything In 2027: Creators, Triggers & Communities | Kent Yoshimura

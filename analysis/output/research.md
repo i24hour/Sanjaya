@@ -1,12 +1,12 @@
 # Raj Shamani's *Figuring Out*: what he talks about, what works, what's next
 
-Built from 649 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 575 numbered podcast episodes (FO1 to FO601), 553 of them with a transcript.
+Built from 650 channel videos: 618 transcripts downloaded, 18 videos with no transcript on YouTube. The analysis covers the 576 numbered podcast episodes (FO1 to FO602), 553 of them with a transcript.
 
 ## Key findings
 
 1. **The show has moved from business to the mind.** Psychology & Self-Growth went from 17% to 30% of episodes (last 50 vs the 100 before), while Business, Money and Health shrank.
 2. **The language has swung back to English.** English-language episodes went from 71% in FO1–100 down to 7% in FO201–300 (the Hindi, Indian-guest era) and back up to nan% in FO601–700, as foreign guests took over. Hindi and English episodes get about the same median views.
-3. **What gets watched isn't what he makes most.** Among topics with 5+ recent episodes, Crime & Dark Side (2.25M median) and Geopolitics & Defence (1.80M) lead; Education & Career trails at 0.53M. Geopolitics is 10% of episodes but 20% of views, while Health is 16% of episodes and 11% of views.
+3. **What gets watched isn't what he makes most.** Among topics with 5+ recent episodes, Crime & Dark Side (2.25M median) and Geopolitics & Defence (1.80M) lead; Education & Career trails at 0.54M. Geopolitics is 10% of episodes but 20% of views, while Health is 16% of episodes and 11% of views.
 4. **Longer episodes get more views.** Episodes over 2 hours have a 1.50M median, against 0.77M for 1–1.5 hours (likely partly because bigger guests get longer conversations).
 5. **Next episode:** most likely Psychology & Self-Growth (20%), then Business & Startups and Health & Fitness. Topic choice is only weakly predictable (17% first-guess accuracy vs 10% for the obvious baseline).
 
@@ -21,7 +21,7 @@ Built from 649 channel videos: 618 transcripts downloaded, 18 videos with no tra
 | Entertainment & Celebrities | 48 | 8% |
 | Geopolitics & Defence | 46 | 8% |
 | Politics & Governance | 32 | 6% |
-| Tech & AI | 28 | 5% |
+| Tech & AI | 29 | 5% |
 | Education & Career | 24 | 4% |
 | Crime & Dark Side | 22 | 4% |
 | Sports | 19 | 3% |
@@ -50,7 +50,7 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | History & Culture | 1% | 1% | 0% | 0% | 1% | 0% | 0% |
 | Other | 0% | 0% | 0% | 0% | 0% | 2% | 0% |
 | *English-language episodes* | 71% | 31% | 7% | 12% | 18% | 73% | nan% |
-| *Median views* | 0.25M | 0.72M | 0.93M | 1.10M | 0.95M | 1.10M | 0.26M |
+| *Median views* | 0.25M | 0.72M | 0.93M | 1.10M | 0.95M | 1.10M | 0.34M |
 
 ## 3. What gets watched (last 200 episodes)
 
@@ -59,14 +59,14 @@ Each episode gets the topic its title and transcript score highest on (keywords 
 | Crime & Dark Side | 6 | 2.25M | 3% | 5% |
 | Geopolitics & Defence | 20 | 1.80M | 10% | 20% |
 | Sports | 12 | 1.45M | 6% | 4% |
+| Psychology & Self-Growth | 33 | 1.40M | 16% | 15% |
 | Tech & AI | 12 | 1.35M | 6% | 6% |
-| Psychology & Self-Growth | 33 | 1.30M | 16% | 15% |
 | Politics & Governance | 7 | 1.30M | 4% | 5% |
 | Money & Investing | 30 | 1.05M | 15% | 17% |
 | Business & Startups | 25 | 0.99M | 12% | 7% |
 | Entertainment & Celebrities | 16 | 0.98M | 8% | 8% |
 | Health & Fitness | 33 | 0.67M | 16% | 11% |
-| Education & Career | 6 | 0.53M | 3% | 1% |
+| Education & Career | 6 | 0.54M | 3% | 1% |
 
 Topics whose share of views beats their share of episodes are under-served by the show; the reverse are over-served. Topics with fewer than 5 episodes are too thin to read much into.
 
@@ -125,7 +125,7 @@ Independent of the topic list above: an unsupervised model (NMF) groups transcri
 - 17 episodes: बॉल, प्लेयर, बैटिंग, आईपीएल, विराट, कैप्टन, प्लेयर्स, बॉलर, खेलना
 - 11 episodes: गाने, गाना, सॉन्ग, सिंगर, आर्टिस्ट, सिंगिंग, एल्बम, पंजाबी, सिंगर्स
 
-## 5. Forecast for FO602
+## 5. Forecast for FO603
 
 | Topic | Probability |
 |---|---|
@@ -134,7 +134,7 @@ Independent of the topic list above: an unsupervised model (NMF) groups transcri
 | Health & Fitness | 11% |
 | Money & Investing | 11% |
 | Geopolitics & Defence | 11% |
-| Tech & AI | 7% |
+| Tech & AI | 8% |
 
 Tested on the last 120 episodes, each predicted only from the episodes before it:
 
